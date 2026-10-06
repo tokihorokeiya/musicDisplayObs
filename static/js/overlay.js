@@ -169,7 +169,7 @@ function applyTheme(themeName) {
         themeLink.rel = 'stylesheet';
         document.head.appendChild(themeLink);
     }
-    const targetHref = `/static/css/themes/${themeName}.css?v=5.6`;
+    const targetHref = `/static/css/themes/${themeName}.css?v=5.7`;
     if (themeLink.getAttribute('href') !== targetHref) {
         themeLink.href = targetHref;
     }

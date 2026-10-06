@@ -4,8 +4,7 @@
 .theme-vinyl .widget-card {
   width: 860px;
   height: 200px;
-  background: rgba(20, 20, 25, 0.92);
-  backdrop-filter: blur(15px);
+  background: rgba(20, 20, 25, 0.94);
   border-radius: 24px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   display: flex;

@@ -5,8 +5,6 @@
   width: 860px;
   height: 200px;
   background: rgba(30, 22, 18, 0.95);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
   border-radius: 28px;
   border: 2px solid rgba(245, 158, 11, 0.4);
   box-shadow: 0 20px 50px rgba(0,0,0,0.7), 0 0 35px rgba(245, 158, 11, 0.18);
