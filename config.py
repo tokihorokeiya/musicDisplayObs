@@ -75,9 +75,15 @@ def load_config():
         try:
             with open(CONFIG_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
-                config = DEFAULT_CONFIG.copy()
-                config.update(data)
-                return config
+                if isinstance(data, dict):
+                    config = DEFAULT_CONFIG.copy()
+                    if "port" in data:
+                        try:
+                            data["port"] = int(data["port"])
+                        except (ValueError, TypeError):
+                            data["port"] = DEFAULT_CONFIG["port"]
+                    config.update(data)
+                    return config
         except Exception as e:
             print(f"Error reading config: {e}")
     return DEFAULT_CONFIG.copy()

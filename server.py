@@ -80,7 +80,10 @@ class MediaServer:
         # Ensure path is safely within the static/templates directory
         expected_dir = os.path.abspath(os.path.join(self.base_dir, "static", "templates"))
         real_path = os.path.abspath(path)
-        if not real_path.startswith(expected_dir + os.sep) and real_path != expected_dir:
+        try:
+            if os.path.commonpath([expected_dir, real_path]) != expected_dir:
+                return ""
+        except ValueError:
             return ""
         if os.path.exists(real_path):
             try:
@@ -94,12 +97,16 @@ class MediaServer:
         content = self._get_template("overlay.html")
         if content is not None:
             theme = request.query.get("theme", "").strip()
+            active_theme = "glassmorphism"
+            if self.media_engine and hasattr(self.media_engine, "current_data"):
+                active_theme = self.media_engine.current_data.get("active_theme", "glassmorphism")
+
             if not theme or theme in ("active", "global"):
-                theme = self.media_engine.current_data.get("active_theme", "glassmorphism")
+                theme = active_theme
             
             # Whitelist validation to prevent XSS and path traversal
             if theme not in ALLOWED_THEMES:
-                theme = self.media_engine.current_data.get("active_theme", "glassmorphism")
+                theme = active_theme
                 if theme not in ALLOWED_THEMES:
                     theme = "glassmorphism"
 
@@ -115,7 +122,8 @@ class MediaServer:
         return web.Response(text="<h1>Overlay Not Found</h1>", content_type="text/html", status=404)
 
     async def _handle_api_status(self, request):
-        return web.json_response(self.media_engine.current_data, headers=self._no_cache_headers())
+        data = self.media_engine.current_data if (self.media_engine and hasattr(self.media_engine, "current_data")) else {}
+        return web.json_response(data, headers=self._no_cache_headers())
 
     async def _handle_websocket(self, request):
         ws = web.WebSocketResponse()
@@ -124,7 +132,8 @@ class MediaServer:
 
         # Send current media state immediately on connect
         try:
-            await ws.send_str(json.dumps(self.media_engine.current_data))
+            data = self.media_engine.current_data if (self.media_engine and hasattr(self.media_engine, "current_data")) else {}
+            await ws.send_str(json.dumps(data))
         except Exception:
             pass
 

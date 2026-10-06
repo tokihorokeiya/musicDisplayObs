@@ -17,11 +17,11 @@ logger = logging.getLogger("MediaEngine")
 # Pre-compiled regex patterns for high-throughput string cleaning & extraction
 RE_TOPIC = re.compile(r'\s*-\s*Topic$', re.IGNORECASE)
 CLUTTER_PATTERNS = [
-    re.compile(r'\s*[\(\[\{【](?:official\s+)?(?:music\s+video|video|audio|lyric\s+video|visualizer|mv|hd|4k|remastered|performance\s+video|live|official)[\)\]\}】]', re.IGNORECASE),
+    re.compile(r'\s*[\(\[\{【](?:official\s+)?(?:music\s+video|video|audio|lyric\s+video|lyrics|visualizer|mv|hd|4k|remastered(?:\s*\d+)?|performance\s+video|live|official)[\)\]\}】]', re.IGNORECASE),
     re.compile(r'\s*[\(\[\{【](?:full\s+ver\.|full\s+version|mv)[\)\]\}】]', re.IGNORECASE),
-    re.compile(r'\s*\|?\s*Official\s+(?:Music\s+)?Video\s*$', re.IGNORECASE),
-    re.compile(r'\s*\|?\s*Official\s+Audio\s*$', re.IGNORECASE),
-    re.compile(r'\s*【MV】\s*$', re.IGNORECASE),
+    re.compile(r'\s*[/\\|]*\s*Official\s+(?:Music\s+)?Video\s*$', re.IGNORECASE),
+    re.compile(r'\s*[/\\|]*\s*Official\s+Audio\s*$', re.IGNORECASE),
+    re.compile(r'\s*【(?:公式|公式MV|MV)】\s*$', re.IGNORECASE),
     re.compile(r'\s*\[MV\]\s*$', re.IGNORECASE),
     re.compile(r'\s*\(MV\)\s*$', re.IGNORECASE)
 ]
@@ -37,10 +37,10 @@ def parse_song_and_artist(raw_title, raw_artist):
     Memoized with LRU cache for O(1) instantaneous lookups during polling.
     """
     if not raw_title:
-        return "", raw_artist or ""
+        return "", str(raw_artist or "").strip()
         
-    title = raw_title.strip()
-    artist = raw_artist.strip() if raw_artist else ""
+    title = str(raw_title).strip()
+    artist = str(raw_artist or "").strip()
 
     # 1. Clean "- Topic" from artist channel names (YouTube Music auto-generated)
     artist = RE_TOPIC.sub('', artist)

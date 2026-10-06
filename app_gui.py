@@ -156,8 +156,12 @@ LANGUAGE_OPTIONS = [
 def format_time_str(seconds):
     if not seconds or seconds < 0:
         return "00:00"
-    m = int(seconds) // 60
-    s = int(seconds) % 60
+    total_sec = int(seconds)
+    h = total_sec // 3600
+    m = (total_sec % 3600) // 60
+    s = total_sec % 60
+    if h > 0:
+        return f"{h}:{m:02d}:{s:02d}"
     return f"{m:02d}:{s:02d}"
 
 class UpdateDialog(ctk.CTkToplevel):

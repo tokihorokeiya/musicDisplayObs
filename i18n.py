@@ -2172,11 +2172,20 @@ TRANSLATIONS = { 'zh_TW': { 'app_title': 'OBS 即時音樂動態顯示器',
 
 def get_text(lang, key, default=""):
     trans = TRANSLATIONS.get(lang, TRANSLATIONS.get("zh_TW", {}))
-    return trans.get(key, default)
+    if key in trans:
+        return trans[key]
+    fallback = TRANSLATIONS.get("zh_TW", {}).get(key, TRANSLATIONS.get("en", {}).get(key, default))
+    return fallback
 
 def get_theme_info(lang, theme_id):
     trans = TRANSLATIONS.get(lang, TRANSLATIONS.get("zh_TW", {}))
     theme_dict = trans.get("themes", {})
     if theme_id in theme_dict:
         return theme_dict[theme_id]
-    return TRANSLATIONS["zh_TW"]["themes"].get(theme_id, (theme_id, ""))
+    fallback_dict = TRANSLATIONS.get("zh_TW", {}).get("themes", {})
+    if theme_id in fallback_dict:
+        return fallback_dict[theme_id]
+    en_dict = TRANSLATIONS.get("en", {}).get("themes", {})
+    if theme_id in en_dict:
+        return en_dict[theme_id]
+    return (theme_id, "")

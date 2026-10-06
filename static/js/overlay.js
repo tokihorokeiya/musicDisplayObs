@@ -181,10 +181,14 @@ function applyTheme(themeName) {
 function formatTime(seconds) {
     if (!seconds || isNaN(seconds) || seconds < 0) return "00:00";
     const totalSec = Math.floor(seconds);
-    const m = Math.floor(totalSec / 60);
+    const h = Math.floor(totalSec / 3600);
+    const m = Math.floor((totalSec % 3600) / 60);
     const s = totalSec % 60;
     const mm = m < 10 ? `0${m}` : `${m}`;
     const ss = s < 10 ? `0${s}` : `${s}`;
+    if (h > 0) {
+        return `${h}:${mm}:${ss}`;
+    }
     return `${mm}:${ss}`;
 }
 

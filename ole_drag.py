@@ -412,6 +412,8 @@ def setup_native_drag_and_drop(widget, get_url_func, on_drag_success_callback=No
     - Drag (>= 6px movement): starts native OLE DoDragDrop with URL into OBS Studio
     - Re-entrancy locked to ensure stability during modal COM loops.
     """
+    if not widget:
+        return
     state = {
         "start_x": 0,
         "start_y": 0,
