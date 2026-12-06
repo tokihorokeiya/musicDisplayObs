@@ -1,0 +1,22 @@
+/* ==========================================================================
+   VARIANT THEME: BENTO_LIGHT
+   ========================================================================== */
+.theme-bento_light .widget-card {
+  width: 890px; height: 192px; background: transparent;
+  display: grid; grid-template-columns: 176px 1fr 116px; gap: 14px;
+}
+.theme-bento_light .bento-tile { background: #ffffff; border-radius: 26px; box-shadow: 0 10px 26px rgba(15,23,42,0.14); }
+.theme-bento_light .bento-art { position: relative; padding: 12px; }
+.theme-bento_light .cover-placeholder { position: absolute; inset: 12px; border-radius: 18px; background: #eef2ff; color: #6366f1; display: flex; align-items: center; justify-content: center; font-size: 36px; }
+.theme-bento_light .cover-art { position: relative; z-index: 2; width: 100%; height: 100%; border-radius: 18px; object-fit: cover; }
+.theme-bento_light .bento-main { padding: 20px 26px; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.theme-bento_light .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #6366f1; margin-bottom: 4px; }
+.theme-bento_light .track-title { font-size: 25px; color: #0f172a !important; text-shadow: none; }
+.theme-bento_light .artist-name { font-size: 15px; color: #64748b; }
+.theme-bento_light .progress-bar-container { background: #e2e8f0; }
+.theme-bento_light .progress-bar-fill { background: #6366f1; }
+.theme-bento_light .time-display { color: #64748b; }
+.theme-bento_light .bento-eq { background: #eef2ff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.theme-bento_light .sound-bars { height: 34px; gap: 5px; }
+.theme-bento_light .sound-bars span { width: 5px; background: #6366f1; }
+.theme-bento_light .eq-tag { font-size: 12px; font-weight: 800; color: #4f46e5; letter-spacing: 0.1em; }

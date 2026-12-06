@@ -1,0 +1,61 @@
+/* ==========================================================================
+   VARIANT THEME: LOFI_POLAROID
+   ========================================================================== */
+.theme-lofi_polaroid .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-lofi_polaroid .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-lofi_polaroid .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  object-fit: cover;
+  border: none;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-lofi_polaroid .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-lofi_polaroid .widget-card {
+  width: 860px; height: 196px;
+  background: linear-gradient(135deg, #2c211b 0%, #1f1713 100%);
+  border: 2.5px solid #d4a373; border-radius: 26px; box-shadow: 0 16px 36px rgba(0,0,0,0.45);
+  display: flex; align-items: center; padding: 24px 30px; gap: 28px;
+}
+.theme-lofi_polaroid .cover-wrapper {
+  width: 132px; height: 146px; background: #ffffff; padding: 8px 8px 24px 8px;
+  border-radius: 4px; transform: rotate(-4deg); box-shadow: 0 10px 22px rgba(0,0,0,0.5);
+}
+.theme-lofi_polaroid .cover-placeholder { inset: 8px 8px 24px 8px; }
+.theme-lofi_polaroid .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: #e9c46a; }
+.theme-lofi_polaroid .track-title { font-size: 26px; color: #faedcd !important; }
+.theme-lofi_polaroid .artist-name { font-size: 16px; color: #d4a373; }
+.theme-lofi_polaroid .progress-bar-container { background: rgba(212,163,115,0.22); }
+.theme-lofi_polaroid .progress-bar-fill { background: #e9c46a; }
+.theme-lofi_polaroid .time-display { color: #faedcd; }
+.theme-lofi_polaroid .sound-bars span { background: #e9c46a; }

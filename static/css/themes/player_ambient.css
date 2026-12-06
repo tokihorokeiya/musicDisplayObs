@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VARIANT THEME: PLAYER_AMBIENT
+   ========================================================================== */
+.theme-player_ambient .cover-wrapper {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-player_ambient .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  border: 1.5px solid rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-player_ambient .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 1.5px solid rgba(255,255,255,0.2);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+  background: #18181b;
+}
+.theme-player_ambient .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-player_ambient .widget-card {
+  width: 860px; height: 192px;
+  background: linear-gradient(125deg, #312e81 0%, #1e1b4b 48%, #0f172a 100%);
+  border: 1.5px solid rgba(255,255,255,0.18); border-radius: 26px;
+  box-shadow: 0 18px 42px rgba(49,46,129,0.45);
+  display: flex; align-items: center; padding: 24px 30px; gap: 24px;
+}
+.theme-player_ambient .top-row { display: none; }
+.theme-player_ambient .track-title { font-size: 27px; color: #ffffff !important; }
+.theme-player_ambient .artist-name { font-size: 16px; color: #c7d2fe; }
+.theme-player_ambient .progress-bar-container { background: rgba(255,255,255,0.22); height: 6px; border-radius: 99px; }
+.theme-player_ambient .progress-bar-fill { background: #ffffff; border-radius: 99px; }
+.theme-player_ambient .time-display { color: #e0e7ff; }
+.theme-player_ambient .sound-bars { height: 28px; }
+.theme-player_ambient .sound-bars span { width: 4px; background: #a5b4fc; }

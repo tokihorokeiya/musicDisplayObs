@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VARIANT THEME: DI_DAYLIGHT
+   ========================================================================== */
+.theme-di_daylight .cover-wrapper {
+  position: relative;
+  width: 86px;
+  height: 86px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-di_daylight .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  border: 1.5px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-di_daylight .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  object-fit: cover;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.12);
+  background: #18181b;
+}
+.theme-di_daylight .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-di_daylight .widget-card {
+  width: 830px; height: 122px; background: #ffffff;
+  border: 2px solid #e2e8f0; border-radius: 999px;
+  box-shadow: 0 14px 34px rgba(15,23,42,0.16);
+  display: flex; align-items: center; padding: 16px 32px 16px 20px; gap: 20px;
+}
+.theme-di_daylight .top-row { display: none; }
+.theme-di_daylight .track-title { font-size: 22px; color: #09090b !important; text-shadow: none; }
+.theme-di_daylight .artist-name { font-size: 14px; color: #71717a; }
+.theme-di_daylight .progress-section { margin-top: 6px; }
+.theme-di_daylight .progress-bar-container { background: #e4e4e7; height: 5px; }
+.theme-di_daylight .progress-bar-fill { background: #18181b; }
+.theme-di_daylight .time-display { color: #71717a; }
+.theme-di_daylight .sound-bars { height: 26px; }
+.theme-di_daylight .sound-bars span { width: 4px; background: #18181b; }

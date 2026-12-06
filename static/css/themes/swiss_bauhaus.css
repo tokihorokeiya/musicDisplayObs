@@ -1,0 +1,60 @@
+/* ==========================================================================
+   VARIANT THEME: SWISS_BAUHAUS
+   ========================================================================== */
+.theme-swiss_bauhaus .cover-wrapper {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-swiss_bauhaus .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: 3px solid #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-swiss_bauhaus .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 3px solid #111111;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-swiss_bauhaus .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-swiss_bauhaus .widget-card {
+  width: 870px; height: 188px; background: #f5f2eb;
+  border: 4px solid #111111; border-radius: 0; display: flex; align-items: stretch; padding: 0;
+}
+.theme-swiss_bauhaus .bauhaus-bar { width: 26px; display: flex; flex-direction: column; border-right: 4px solid #111111; flex-shrink: 0; }
+.theme-swiss_bauhaus .bauhaus-bar span:nth-child(1) { flex: 1; background: #dc2626; border-bottom: 3px solid #111; }
+.theme-swiss_bauhaus .bauhaus-bar span:nth-child(2) { flex: 1; background: #facc15; border-bottom: 3px solid #111; }
+.theme-swiss_bauhaus .bauhaus-bar span:nth-child(3) { flex: 1; background: #1d4ed8; }
+.theme-swiss_bauhaus .bauhaus-cover-col { width: 170px; border-right: 4px solid #111111; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.theme-swiss_bauhaus .cover-placeholder { background: #e5e2d9; color: #111; }
+.theme-swiss_bauhaus .info-box { padding: 20px 26px; }
+.theme-swiss_bauhaus .theme-badge { font-size: 11px; font-weight: 900; letter-spacing: 0.14em; color: #dc2626; margin-bottom: 4px; }
+.theme-swiss_bauhaus .track-title { font-size: 26px; font-weight: 900; text-transform: uppercase; letter-spacing: -0.5px; color: #111111 !important; text-shadow: none; }
+.theme-swiss_bauhaus .artist-name { font-size: 15px; font-weight: 700; color: #333333; }
+.theme-swiss_bauhaus .progress-bar-container { background: #d4d4d8; border-radius: 0; height: 8px; }
+.theme-swiss_bauhaus .progress-bar-fill { background: #111111; border-radius: 0; }
+.theme-swiss_bauhaus .time-display { color: #111111; font-weight: 800; }

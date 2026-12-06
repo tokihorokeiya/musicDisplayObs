@@ -1,0 +1,56 @@
+/* ==========================================================================
+   VARIANT THEME: KAWAII_MILK
+   ========================================================================== */
+.theme-kawaii_milk .cover-wrapper {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-kawaii_milk .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-kawaii_milk .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(244,63,94,0.22);
+  background: #18181b;
+}
+.theme-kawaii_milk .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-kawaii_milk .widget-card {
+  width: 860px; height: 192px;
+  background: linear-gradient(180deg, #fff1f2 0%, #ffe4e6 100%);
+  border: 3.5px solid #fda4af; border-radius: 36px; box-shadow: 0 8px 0 #fb7185;
+  display: flex; align-items: center; padding: 24px 28px; gap: 22px;
+}
+.theme-kawaii_milk .theme-badge { background: #fb7185; color: #ffffff; font-size: 11px; font-weight: 800; padding: 3px 12px; border-radius: 99px; }
+.theme-kawaii_milk .track-title { font-size: 25px; color: #9f1239 !important; text-shadow: none; }
+.theme-kawaii_milk .artist-name { font-size: 15px; color: #be123c; }
+.theme-kawaii_milk .progress-bar-container { background: #fecdd3; height: 8px; border-radius: 99px; }
+.theme-kawaii_milk .progress-bar-fill { background: linear-gradient(90deg, #fb7185, #f472b6); border-radius: 99px; }
+.theme-kawaii_milk .time-display { color: #be123c; }
+.theme-kawaii_milk .sound-bars span { background: #fb7185; }

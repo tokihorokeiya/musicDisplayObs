@@ -1,0 +1,72 @@
+/* ==========================================================================
+   VARIANT THEME: RETRO_SILVER
+   ========================================================================== */
+.theme-retro_silver .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-retro_silver .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  border: 2.5px solid #3f3f46;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-retro_silver .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 2.5px solid #3f3f46;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  background: #18181b;
+}
+.theme-retro_silver .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-retro_silver .widget-card {
+  width: 880px; height: 188px;
+  background: linear-gradient(180deg, #e4e4e7 0%, #d4d4d8 52%, #a1a1aa 100%);
+  border: 2.5px solid #52525b; border-radius: 10px;
+  box-shadow: inset 0 1px 0 #ffffff, 0 14px 32px rgba(0,0,0,0.35);
+  display: flex; align-items: center; padding: 22px 26px; gap: 22px;
+}
+.theme-retro_silver .theme-badge {
+  font-family: "Space Mono", monospace; font-size: 11px; font-weight: 700;
+  background: #18181b; color: #fbbf24; padding: 3px 9px; border-radius: 4px;
+}
+.theme-retro_silver .track-title { font-size: 25px; color: #18181b !important; text-shadow: none; }
+.theme-retro_silver .artist-name { font-size: 15px; color: #3f3f46; }
+.theme-retro_silver .progress-bar-container { background: #71717a; height: 7px; }
+.theme-retro_silver .progress-bar-fill { background: #d97706; }
+.theme-retro_silver .time-display { color: #18181b; font-family: "Space Mono", monospace; }
+.theme-retro_silver .vu-meter {
+  width: 96px; height: 78px; background: #fef3c7; border: 2.5px solid #3f3f46; border-radius: 6px;
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 8px;
+  box-shadow: inset 0 0 14px rgba(217,119,6,0.35); flex-shrink: 0; position: relative; overflow: hidden;
+}
+.theme-retro_silver .vu-label { font-family: "Space Mono", monospace; font-size: 11px; font-weight: 800; color: #92400e; }
+.theme-retro_silver .vu-arc { width: 70px; height: 36px; border-top: 2px solid #b45309; border-radius: 70px 70px 0 0; position: relative; }
+.theme-retro_silver .vu-needle {
+  position: absolute; left: 50%; bottom: -4px; width: 2.5px; height: 38px; background: #dc2626;
+  transform-origin: bottom center; transform: rotate(-22deg);
+}
+.theme-retro_silver .widget-card.playing .vu-needle { animation: vuSwing 1.4s ease-in-out infinite alternate; }
+@keyframes vuSwing { 0% { transform: rotate(-28deg); } 50% { transform: rotate(22deg); } 100% { transform: rotate(8deg); } }

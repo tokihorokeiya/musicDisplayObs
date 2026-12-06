@@ -1,0 +1,65 @@
+/* ==========================================================================
+   VARIANT THEME: WITCH_ASTROLABE
+   ========================================================================== */
+.theme-witch_astrolabe .cover-wrapper {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-witch_astrolabe .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid #f4f6fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-witch_astrolabe .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f4f6fa;
+  box-shadow: 0 0 18px rgba(246,211,139,0.28);
+  background: #18181b;
+}
+.theme-witch_astrolabe .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-witch_astrolabe .widget-card {
+  width: 900px; height: 196px;
+  background-color: #0b152c;
+  background-image: radial-gradient(rgba(255,255,255,0.65) 1px, transparent 1px), radial-gradient(rgba(246,211,139,0.55) 1.3px, transparent 1.3px), linear-gradient(rgba(122,162,212,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(122,162,212,0.12) 1px, transparent 1px);
+  background-size: 52px 52px, 76px 76px, 28px 28px, 28px 28px;
+  background-position: 10px 8px, 34px 26px, 0 0, 0 0;
+  border: 2.5px solid #e9b963; outline: 1px solid rgba(246,211,139,0.45); outline-offset: -9px;
+  border-radius: 20px; padding: 20px 26px; box-shadow: 0 16px 38px rgba(11,21,44,0.65);
+}
+.theme-witch_astrolabe .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 24px; }
+.theme-witch_astrolabe .cover-placeholder { background: #14264b; color: #f6d38b; }
+.theme-witch_astrolabe .orbit-dash {
+  position: absolute; inset: -9px; border-radius: 50%; border: 1.8px dashed #f6d38b; pointer-events: none;
+}
+.theme-witch_astrolabe .theme-badge { font-family: "Cinzel", Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: #f6d38b; }
+.theme-witch_astrolabe .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #f8fafc !important; }
+.theme-witch_astrolabe .artist-name { font-size: 15px; color: #93c5fd; }
+.theme-witch_astrolabe .progress-bar-container { background: rgba(147,197,253,0.22); height: 6px; border-radius: 99px; }
+.theme-witch_astrolabe .progress-bar-fill { background: linear-gradient(90deg, #93c5fd, #f6d38b, #ffffff); border-radius: 99px; }
+.theme-witch_astrolabe .time-display { color: #fde68a; }
+.theme-witch_astrolabe .sound-bars span { background: #f6d38b; }
+.theme-witch_astrolabe .prop-moonbird { width: 116px; height: 122px; flex-shrink: 0; }

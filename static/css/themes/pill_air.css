@@ -1,0 +1,57 @@
+/* ==========================================================================
+   VARIANT THEME: PILL_AIR
+   ========================================================================== */
+.theme-pill_air .cover-wrapper {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-pill_air .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-pill_air .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.15);
+  background: #18181b;
+}
+.theme-pill_air .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-pill_air .widget-card {
+  width: 820px; height: 112px; background: rgba(255,255,255,0.94);
+  border: 2px solid #e2e8f0; border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(15,23,42,0.14);
+  display: flex; align-items: center; padding: 14px 32px 14px 18px; gap: 20px;
+}
+.theme-pill_air .top-row { display: none; }
+.theme-pill_air .track-title { font-size: 22px; color: #0f172a !important; text-shadow: none; }
+.theme-pill_air .artist-name { font-size: 14px; color: #64748b; }
+.theme-pill_air .progress-section { margin-top: 6px; }
+.theme-pill_air .progress-bar-container { background: #e2e8f0; height: 5px; }
+.theme-pill_air .progress-bar-fill { background: #3b82f6; }
+.theme-pill_air .time-display { color: #64748b; font-size: 12px; }
+.theme-pill_air .sound-bars span { background: #3b82f6; }

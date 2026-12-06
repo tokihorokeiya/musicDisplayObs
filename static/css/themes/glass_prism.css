@@ -1,0 +1,67 @@
+/* ==========================================================================
+   VARIANT THEME: GLASS_PRISM
+   ========================================================================== */
+.theme-glass_prism .cover-wrapper {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-glass_prism .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  border: 2.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-glass_prism .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 8px 22px rgba(14,165,233,0.22);
+  background: #18181b;
+}
+.theme-glass_prism .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-glass_prism .widget-card {
+  width: 860px; height: 184px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.82) 0%, rgba(224,242,254,0.72) 55%, rgba(243,232,255,0.74) 100%);
+  backdrop-filter: blur(26px); -webkit-backdrop-filter: blur(26px);
+  border: 2.5px solid rgba(255,255,255,0.96); border-radius: 32px;
+  box-shadow: 0 14px 36px rgba(56,189,248,0.22), inset 0 1px 0 #ffffff;
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px; position: relative; overflow: hidden;
+}
+.theme-glass_prism .prism-sheen {
+  position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  background: linear-gradient(112deg, transparent 22%, rgba(255,255,255,0.55) 45%, rgba(192,132,252,0.18) 56%, transparent 74%);
+}
+.theme-glass_prism .theme-badge {
+  font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #0284c7;
+  background: rgba(255,255,255,0.8); padding: 3px 10px; border-radius: 99px; margin-bottom: 4px;
+}
+.theme-glass_prism .track-title { font-size: 26px; color: #0f172a !important; text-shadow: none; }
+.theme-glass_prism .artist-name { font-size: 16px; color: #475569; margin-top: 2px; }
+.theme-glass_prism .progress-bar-container { background: rgba(15,23,42,0.12); height: 7px; border-radius: 99px; }
+.theme-glass_prism .progress-bar-fill { background: linear-gradient(90deg, #38bdf8, #a855f7, #f472b6); border-radius: 99px; }
+.theme-glass_prism .time-display { color: #334155; }
+.theme-glass_prism .prism-eq { position: relative; z-index: 2; padding-left: 8px; }
+.theme-glass_prism .sound-bars { height: 28px; gap: 4px; }
+.theme-glass_prism .sound-bars span { width: 4px; background: linear-gradient(180deg, #a855f7, #38bdf8); }

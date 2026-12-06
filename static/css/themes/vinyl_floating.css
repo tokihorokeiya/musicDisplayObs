@@ -1,0 +1,26 @@
+/* ==========================================================================
+   VARIANT THEME: VINYL_FLOATING
+   ========================================================================== */
+.theme-vinyl_floating .widget-card {
+  width: 860px; height: 196px; background: transparent;
+  display: flex; align-items: center; padding: 12px 20px; gap: 28px;
+}
+.theme-vinyl_floating .float-disc {
+  width: 156px; height: 156px; border-radius: 50%; flex-shrink: 0;
+  background: repeating-radial-gradient(#0f0f12 0 4px, #202026 4px 7px);
+  border: 2.5px solid rgba(255,255,255,0.3); box-shadow: 0 14px 32px rgba(0,0,0,0.65);
+  display: flex; align-items: center; justify-content: center;
+  animation: floatLpSpin 9s linear infinite; animation-play-state: paused;
+}
+.theme-vinyl_floating .widget-card.playing .float-disc { animation-play-state: running; }
+@keyframes floatLpSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.theme-vinyl_floating .float-label { position: relative; width: 70px; height: 70px; border-radius: 50%; overflow: hidden; border: 2.5px solid #ffffff; background: #1e293b; }
+.theme-vinyl_floating .cover-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #38bdf8; font-size: 24px; }
+.theme-vinyl_floating .cover-art { position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; }
+.theme-vinyl_floating .info-box { flex: 1; min-width: 0; text-shadow: 0 3px 12px rgba(0,0,0,0.9); }
+.theme-vinyl_floating .theme-badge { font-size: 12px; font-weight: 800; letter-spacing: 0.18em; color: #38bdf8; margin-bottom: 4px; }
+.theme-vinyl_floating .track-title { font-size: 30px; color: #ffffff !important; }
+.theme-vinyl_floating .artist-name { font-size: 18px; color: #f1f5f9; }
+.theme-vinyl_floating .progress-bar-container { background: rgba(255,255,255,0.32); height: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+.theme-vinyl_floating .progress-bar-fill { background: #ffffff; }
+.theme-vinyl_floating .time-display { color: #ffffff; text-shadow: 0 2px 8px rgba(0,0,0,0.9); }

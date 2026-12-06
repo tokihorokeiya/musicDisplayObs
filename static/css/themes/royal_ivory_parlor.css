@@ -1,0 +1,62 @@
+/* ==========================================================================
+   VARIANT THEME: ROYAL_IVORY_PARLOR
+   ========================================================================== */
+.theme-royal_ivory_parlor .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-royal_ivory_parlor .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid #d4af68;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-royal_ivory_parlor .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #d4af68;
+  box-shadow: 0 0 0 2.5px #4a3569;
+  background: #18181b;
+}
+.theme-royal_ivory_parlor .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-royal_ivory_parlor .widget-card {
+  width: 900px; height: 196px;
+  background: linear-gradient(180deg, #fdfcf9 0%, #f3eff7 100%);
+  border: 3.5px solid #4a3569; outline: 2px solid #d4af68; outline-offset: -10px;
+  border-radius: 22px; padding: 20px 26px; box-shadow: 0 12px 30px rgba(47,33,71,0.22);
+}
+.theme-royal_ivory_parlor .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-royal_ivory_parlor .cover-placeholder { background: #ede9fe; color: #4a3569; }
+.theme-royal_ivory_parlor .theme-badge {
+  background: #4a3569; color: #f5d996; font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em;
+  padding: 3px 10px; border-radius: 4px;
+}
+.theme-royal_ivory_parlor .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #2f2147 !important; text-shadow: none; }
+.theme-royal_ivory_parlor .artist-name { font-size: 15px; color: #6b5882; }
+.theme-royal_ivory_parlor .progress-bar-container { background: #e4dceb; height: 6px; border-radius: 99px; }
+.theme-royal_ivory_parlor .progress-bar-fill { background: linear-gradient(90deg, #4a3569, #d4af68); border-radius: 99px; }
+.theme-royal_ivory_parlor .time-display { color: #4a3569; font-weight: 700; }
+.theme-royal_ivory_parlor .sound-bars span { background: #3898d4; }
+.theme-royal_ivory_parlor .prop-monocle { width: 116px; height: 122px; flex-shrink: 0; }

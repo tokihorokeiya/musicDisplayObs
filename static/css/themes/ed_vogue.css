@@ -1,0 +1,54 @@
+/* ==========================================================================
+   VARIANT THEME: ED_VOGUE
+   ========================================================================== */
+.theme-ed_vogue .cover-wrapper {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-ed_vogue .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: 1.5px solid #1c1917;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-ed_vogue .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 1.5px solid #1c1917;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-ed_vogue .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-ed_vogue .widget-card {
+  width: 860px; height: 188px; background: #fbfaf7;
+  border: 1.5px solid #1c1917; border-radius: 0; box-shadow: 0 14px 32px rgba(0,0,0,0.2);
+  display: flex; align-items: center; padding: 24px 30px; gap: 26px;
+}
+.theme-ed_vogue .theme-badge { font-size: 10px; font-weight: 700; letter-spacing: 0.22em; color: #57534e; }
+.theme-ed_vogue .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-style: italic; font-size: 30px; color: #0c0a09 !important; text-shadow: none; }
+.theme-ed_vogue .artist-name { font-size: 15px; color: #57534e; letter-spacing: 0.04em; }
+.theme-ed_vogue .progress-bar-container { background: #e7e5e4; height: 3px; border-radius: 0; }
+.theme-ed_vogue .progress-bar-fill { background: #0c0a09; border-radius: 0; }
+.theme-ed_vogue .time-display { color: #292524; }

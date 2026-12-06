@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VARIANT THEME: BC_ESPORTS
+   ========================================================================== */
+.theme-bc_esports .cover-wrapper {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-bc_esports .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px;
+  border: 2.5px solid #eab308;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-bc_esports .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  object-fit: cover;
+  border: 2.5px solid #eab308;
+  box-shadow: 0 0 16px rgba(234,179,8,0.3);
+  background: #18181b;
+}
+.theme-bc_esports .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-bc_esports .widget-card {
+  width: 900px; height: 156px;
+  background: linear-gradient(90deg, #0f172a 0%, #1e1b4b 100%);
+  border-bottom: 5px solid #eab308; border-left: 12px solid #eab308;
+  clip-path: polygon(0 0, 96% 0, 100% 100%, 0 100%);
+  display: flex; align-items: center; padding: 18px 46px 18px 26px; gap: 22px;
+}
+.theme-bc_esports .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: #facc15; }
+.theme-bc_esports .track-title { font-size: 25px; text-transform: uppercase; color: #ffffff !important; }
+.theme-bc_esports .artist-name { font-size: 15px; color: #cbd5e1; }
+.theme-bc_esports .progress-bar-container { background: rgba(255,255,255,0.16); border-radius: 0; }
+.theme-bc_esports .progress-bar-fill { background: #facc15; border-radius: 0; }
+.theme-bc_esports .time-display { color: #fde047; }
+.theme-bc_esports .sound-bars { height: 28px; }
+.theme-bc_esports .sound-bars span { width: 4px; background: #facc15; border-radius: 0; }

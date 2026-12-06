@@ -1,0 +1,54 @@
+/* ==========================================================================
+   VARIANT THEME: MIN_ZEN
+   ========================================================================== */
+.theme-min_zen .cover-wrapper {
+  position: relative;
+  width: 118px;
+  height: 118px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-min_zen .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  border: 1px solid #d6d1c4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-min_zen .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid #d6d1c4;
+  box-shadow: 0 4px 12px rgba(41,37,36,0.1);
+  background: #18181b;
+}
+.theme-min_zen .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-min_zen .widget-card {
+  width: 830px; height: 168px; background: #edeae2;
+  border: 1.5px solid #d6d1c4; border-radius: 18px; box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px;
+}
+.theme-min_zen .top-row { display: none; }
+.theme-min_zen .track-title { font-size: 25px; font-weight: 600; color: #292524 !important; text-shadow: none; }
+.theme-min_zen .artist-name { font-size: 15px; color: #78716c; }
+.theme-min_zen .progress-bar-container { background: #d6d1c4; height: 4px; }
+.theme-min_zen .progress-bar-fill { background: #57534e; }
+.theme-min_zen .time-display { color: #78716c; }

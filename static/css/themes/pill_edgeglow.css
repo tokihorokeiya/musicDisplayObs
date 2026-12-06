@@ -1,0 +1,59 @@
+/* ==========================================================================
+   VARIANT THEME: PILL_EDGEGLOW
+   ========================================================================== */
+.theme-pill_edgeglow .cover-wrapper {
+  position: relative;
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-pill_edgeglow .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(34,211,238,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-pill_edgeglow .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(34,211,238,0.5);
+  box-shadow: 0 0 14px rgba(34,211,238,0.3);
+  background: #18181b;
+}
+.theme-pill_edgeglow .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-pill_edgeglow .widget-card {
+  width: 830px; height: 108px; background: #09090b;
+  border: 1.5px solid rgba(255,255,255,0.16); border-radius: 999px;
+  padding: 14px 34px 18px 18px; display: flex; align-items: center; gap: 20px; position: relative; overflow: hidden;
+}
+.theme-pill_edgeglow .track-title { font-size: 22px; color: #ffffff !important; }
+.theme-pill_edgeglow .artist-name { font-size: 14px; color: #94a3b8; }
+.theme-pill_edgeglow .edge-right { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+.theme-pill_edgeglow .sound-bars span { background: #22d3ee; }
+.theme-pill_edgeglow .time-display { color: #cbd5e1; font-size: 13px; }
+.theme-pill_edgeglow .edge-progress-track {
+  position: absolute; left: 48px; right: 48px; bottom: 0; height: 5px; background: rgba(255,255,255,0.14);
+}
+.theme-pill_edgeglow .progress-bar-fill {
+  height: 100%; background: linear-gradient(90deg, #22d3ee, #a855f7); box-shadow: 0 0 12px #22d3ee; border-radius: 0;
+}

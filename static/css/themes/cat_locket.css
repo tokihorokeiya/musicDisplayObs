@@ -1,0 +1,64 @@
+/* ==========================================================================
+   VARIANT THEME: CAT_LOCKET
+   ========================================================================== */
+.theme-cat_locket .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cat_locket .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cat_locket .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(56,189,248,0.2);
+  background: #18181b;
+}
+.theme-cat_locket .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cat_locket .widget-card {
+  width: 880px; height: 184px;
+  background: linear-gradient(135deg, #e0f2fe 0%, #9fddfc 100%);
+  border: 3px solid #ffffff; border-radius: 52px;
+  display: flex; align-items: center; padding: 20px 34px; gap: 24px; overflow: visible;
+}
+.theme-cat_locket .cat-ear-cover { position: relative; width: 124px; height: 124px; flex-shrink: 0; }
+.theme-cat_locket .ear-l, .theme-cat_locket .ear-r {
+  position: absolute; top: -12px; width: 32px; height: 32px; background: #ffffff;
+  border: 3px solid #9fddfc; border-radius: 7px; z-index: 1;
+}
+.theme-cat_locket .ear-l { left: 10px; transform: rotate(24deg); }
+.theme-cat_locket .ear-r { right: 10px; transform: rotate(-24deg); }
+.theme-cat_locket .cover-placeholder { background: #f0f9ff; color: #3898d4; }
+.theme-cat_locket .track-title { font-size: 26px; color: #1e3a5f !important; text-shadow: none; }
+.theme-cat_locket .artist-name { font-size: 16px; color: #3b6990; }
+.theme-cat_locket .progress-bar-container { background: rgba(255,255,255,0.88); height: 7px; border-radius: 99px; }
+.theme-cat_locket .progress-bar-fill { background: #60a5fa; border-radius: 99px; }
+.theme-cat_locket .time-display { color: #1e3a5f; }
+.theme-cat_locket .sound-bars { height: 28px; }
+.theme-cat_locket .sound-bars span { width: 4px; background: #ffffff; }

@@ -1,0 +1,54 @@
+/* ==========================================================================
+   VARIANT THEME: MIN_GALLERY
+   ========================================================================== */
+.theme-min_gallery .cover-wrapper {
+  position: relative;
+  width: 118px;
+  height: 118px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-min_gallery .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  border: 1px solid #d4d4d0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-min_gallery .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  object-fit: cover;
+  border: 1px solid #d4d4d0;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-min_gallery .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-min_gallery .widget-card {
+  width: 840px; height: 174px; background: #f8f8f6;
+  border: 1.5px solid #d4d4d0; border-radius: 4px; box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+  display: flex; align-items: center; padding: 24px 32px; gap: 26px;
+}
+.theme-min_gallery .theme-badge { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: #71717a; }
+.theme-min_gallery .track-title { font-size: 25px; font-weight: 600; color: #18181b !important; text-shadow: none; letter-spacing: -0.3px; }
+.theme-min_gallery .artist-name { font-size: 15px; color: #71717a; font-weight: 500; }
+.theme-min_gallery .progress-bar-container { background: #e4e4e7; height: 3px; border-radius: 0; }
+.theme-min_gallery .progress-bar-fill { background: #18181b; border-radius: 0; }
+.theme-min_gallery .time-display { color: #71717a; font-size: 12px; }

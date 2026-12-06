@@ -1,0 +1,59 @@
+/* ==========================================================================
+   VARIANT THEME: PW_KIMONO
+   ========================================================================== */
+.theme-pw_kimono .cover-wrapper {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-pw_kimono .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid #7c68b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-pw_kimono .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #7c68b8;
+  box-shadow: 0 0 0 4px #ffffff;
+  background: #18181b;
+}
+.theme-pw_kimono .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-pw_kimono .widget-card {
+  width: 900px; height: 196px;
+  background: linear-gradient(135deg, #ffffff 0%, #f4f0fc 55%, #e5ddf7 100%);
+  border: 3px solid #9c8ed1; outline: 5px solid #ffffff; outline-offset: -10px; border-radius: 34px;
+  padding: 20px 28px; box-shadow: 0 12px 30px rgba(109,92,168,0.22);
+}
+.theme-pw_kimono .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-pw_kimono .cover-placeholder { background: #ede9fe; color: #6d5ca8; }
+.theme-pw_kimono .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: #6d5ca8; }
+.theme-pw_kimono .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #271e45 !important; text-shadow: none; }
+.theme-pw_kimono .artist-name { font-size: 15px; color: #6d5ca8; }
+.theme-pw_kimono .progress-bar-container { background: #dad1f2; height: 6px; border-radius: 99px; }
+.theme-pw_kimono .progress-bar-fill { background: linear-gradient(90deg, #6d5ca8, #a78bfa); border-radius: 99px; }
+.theme-pw_kimono .time-display { color: #4c3b82; }
+.theme-pw_kimono .sound-bars span { background: #7c68b8; }
+.theme-pw_kimono .prop-watch { width: 100px; height: 118px; flex-shrink: 0; }

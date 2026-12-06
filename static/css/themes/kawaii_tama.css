@@ -1,0 +1,56 @@
+/* ==========================================================================
+   VARIANT THEME: KAWAII_TAMA
+   ========================================================================== */
+.theme-kawaii_tama .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-kawaii_tama .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-kawaii_tama .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 6px 14px rgba(16,185,129,0.2);
+  background: #18181b;
+}
+.theme-kawaii_tama .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-kawaii_tama .widget-card {
+  width: 860px; height: 192px; background: #dcfce7;
+  border: 4px solid #86efac; border-radius: 48px; box-shadow: inset 0 0 0 5px #ffffff;
+  display: flex; align-items: center; padding: 24px 32px; gap: 22px;
+}
+.theme-kawaii_tama .theme-badge { background: #4ade80; color: #064e3b; font-size: 11px; font-weight: 800; padding: 3px 12px; border-radius: 99px; }
+.theme-kawaii_tama .track-title { font-size: 25px; color: #065f46 !important; text-shadow: none; }
+.theme-kawaii_tama .artist-name { font-size: 15px; color: #047857; }
+.theme-kawaii_tama .progress-bar-container { background: #bbf7d0; height: 8px; border-radius: 99px; }
+.theme-kawaii_tama .progress-bar-fill { background: #22c55e; border-radius: 99px; }
+.theme-kawaii_tama .time-display { color: #065f46; }
+.theme-kawaii_tama .sound-bars { height: 28px; }
+.theme-kawaii_tama .sound-bars span { width: 4px; background: #10b981; }

@@ -38,5 +38,32 @@ class TestOleDrag(unittest.TestCase):
         except Exception as e:
             self.fail(f"setup_native_drag_and_drop(None) raised exception: {e}")
 
+    def test_com_object_pinning_and_deferred_free(self):
+        """COM objects must stay pinned until ref_count hits 0 and free cleanly on flush."""
+        if sys.platform != "win32":
+            self.skipTest("Windows-only module")
+        import gc
+        import weakref
+
+        ole_drag.flush_released_com_objects()
+        data_obj = ole_drag.NativeUrlDataObject("http://localhost:11150/overlay")
+        weak_ref = weakref.ref(data_obj)
+        ptr = data_obj.interface_ptr
+
+        # Simulate external AddRef (Chrome/OBS holding ref after DoDragDrop)
+        data_obj.AddRef(ptr)
+        # Drop our own initial ref -> ref_count == 1
+        self.assertEqual(data_obj.Release(ptr), 1)
+        del data_obj
+        gc.collect()
+        self.assertIsNotNone(weak_ref(), "COM object was prematurely GC'd while ref_count > 0")
+
+        # External Release -> ref_count == 0, queued in _PENDING_FREE
+        self.assertEqual(weak_ref().Release(ptr), 0)
+        ole_drag.flush_released_com_objects()
+        del ptr
+        gc.collect()
+        self.assertIsNone(weak_ref(), "COM object leaked after flush_released_com_objects()")
+
 if __name__ == "__main__":
     unittest.main()

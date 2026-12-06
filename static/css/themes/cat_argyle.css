@@ -1,0 +1,66 @@
+/* ==========================================================================
+   VARIANT THEME: CAT_ARGYLE
+   ========================================================================== */
+.theme-cat_argyle .cover-wrapper {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cat_argyle .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cat_argyle .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-cat_argyle .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cat_argyle .widget-card {
+  width: 860px; height: 146px;
+  background-color: #eef8fe;
+  background-image: linear-gradient(135deg, rgba(159,221,252,0.4) 25%, transparent 25%), linear-gradient(225deg, rgba(159,221,252,0.4) 25%, transparent 25%), linear-gradient(45deg, rgba(159,221,252,0.4) 25%, transparent 25%), linear-gradient(315deg, rgba(159,221,252,0.4) 25%, transparent 25%);
+  background-position: 16px 0, 16px 0, 0 0, 0 0; background-size: 32px 32px;
+  border: 3px solid #ffffff; border-radius: 999px; padding: 16px 34px 16px 24px; overflow: visible;
+}
+.theme-cat_argyle .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-cat_argyle .cover-placeholder { background: #f0f9ff; color: #3898d4; }
+.theme-cat_argyle .ear-l, .theme-cat_argyle .ear-r {
+  position: absolute; top: -10px; width: 26px; height: 26px; background: #ffffff;
+  border: 3px solid #9fddfc; border-radius: 6px; z-index: 1;
+}
+.theme-cat_argyle .ear-l { left: 8px; transform: rotate(24deg); }
+.theme-cat_argyle .ear-r { right: 8px; transform: rotate(-24deg); }
+.theme-cat_argyle .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #3898d4; }
+.theme-cat_argyle .track-title { font-size: 23px; color: #274c73 !important; text-shadow: none; }
+.theme-cat_argyle .artist-name { font-size: 14px; color: #5e8cb5; }
+.theme-cat_argyle .progress-section { margin-top: 6px; }
+.theme-cat_argyle .progress-bar-container { background: rgba(255,255,255,0.9); height: 6px; border-radius: 99px; }
+.theme-cat_argyle .progress-bar-fill { background: #60a5fa; border-radius: 99px; }
+.theme-cat_argyle .time-display { color: #274c73; }
+.theme-cat_argyle .sound-bars span { background: #60a5fa; }

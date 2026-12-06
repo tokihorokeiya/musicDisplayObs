@@ -1,0 +1,68 @@
+/* ==========================================================================
+   VARIANT THEME: EURO_1789_IVORY
+   ========================================================================== */
+.theme-euro_1789_ivory .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-euro_1789_ivory .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  border: 3.5px solid #1e232e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-euro_1789_ivory .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 3.5px solid #1e232e;
+  box-shadow: 0 6px 16px rgba(30,35,46,0.22);
+  background: #18181b;
+}
+.theme-euro_1789_ivory .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-euro_1789_ivory .widget-card {
+  width: 900px; height: 196px;
+  background-color: #f7f5f0;
+  background-image: linear-gradient(45deg, #ece8df 25%, transparent 25%), linear-gradient(-45deg, #ece8df 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #ece8df 75%), linear-gradient(-45deg, transparent 75%, #ece8df 75%);
+  background-size: 32px 32px; background-position: 0 0, 0 16px, 16px -16px, -16px 0;
+  border: 3px solid #c4b8a3; border-radius: 14px;
+  box-shadow: inset 0 0 0 6px rgba(255,255,255,0.88), inset 0 0 0 8px #d4c9b6, 0 14px 32px rgba(0,0,0,0.3);
+  padding: 20px 26px; overflow: visible;
+}
+.theme-euro_1789_ivory .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-euro_1789_ivory .cover-placeholder { background: #232834; color: #f7f5f0; }
+.theme-euro_1789_ivory .prop-cap { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); width: 64px; height: 44px; z-index: 5; }
+.theme-euro_1789_ivory .seal-1789 {
+  position: absolute; bottom: -8px; right: -10px; z-index: 5;
+  background: #a61c2b; color: #ffffff; font-family: Georgia, serif; font-weight: 800; font-size: 12px;
+  padding: 3px 8px; border-radius: 4px; border: 2px solid #f7f5f0;
+}
+.theme-euro_1789_ivory .theme-badge { font-family: "Cinzel", Georgia, serif; font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: #a61c2b; }
+.theme-euro_1789_ivory .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #1b1f29 !important; text-shadow: none; }
+.theme-euro_1789_ivory .artist-name { font-size: 15px; color: #5c6475; }
+.theme-euro_1789_ivory .progress-bar-container { background: #dfd8ca; height: 7px; border-radius: 99px; }
+.theme-euro_1789_ivory .progress-bar-fill { background: linear-gradient(90deg, #1e232e, #a61c2b); border-radius: 99px; }
+.theme-euro_1789_ivory .time-display { color: #2c3240; }
+.theme-euro_1789_ivory .sound-bars span { background: #a61c2b; }
+.theme-euro_1789_ivory .prop-beer-pipe { width: 132px; height: 126px; flex-shrink: 0; }

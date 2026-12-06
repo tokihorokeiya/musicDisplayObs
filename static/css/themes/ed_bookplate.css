@@ -1,0 +1,55 @@
+/* ==========================================================================
+   VARIANT THEME: ED_BOOKPLATE
+   ========================================================================== */
+.theme-ed_bookplate .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-ed_bookplate .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  border: 1.5px solid #1b4332;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-ed_bookplate .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  object-fit: cover;
+  border: 1.5px solid #1b4332;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-ed_bookplate .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-ed_bookplate .widget-card {
+  width: 860px; height: 192px; background: #f4efe6;
+  border: 2.5px solid #1b4332; border-radius: 4px;
+  box-shadow: inset 0 0 0 8px #f4efe6, inset 0 0 0 9.5px #1b4332, 0 12px 28px rgba(0,0,0,0.22);
+  display: flex; align-items: center; padding: 26px 34px; gap: 26px;
+}
+.theme-ed_bookplate .theme-badge { font-family: "Playfair Display", Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; color: #2d6a4f; }
+.theme-ed_bookplate .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 27px; color: #1b4332 !important; text-shadow: none; }
+.theme-ed_bookplate .artist-name { font-size: 15px; color: #40916c; }
+.theme-ed_bookplate .progress-bar-container { background: #d8f3dc; height: 4px; }
+.theme-ed_bookplate .progress-bar-fill { background: #1b4332; }
+.theme-ed_bookplate .time-display { color: #1b4332; }

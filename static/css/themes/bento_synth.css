@@ -1,0 +1,20 @@
+/* ==========================================================================
+   VARIANT THEME: BENTO_SYNTH
+   ========================================================================== */
+.theme-bento_synth .widget-card {
+  width: 890px; height: 188px; background: transparent;
+  display: grid; grid-template-columns: 172px 1fr 122px; gap: 12px;
+}
+.theme-bento_synth .bento-art { position: relative; background: #e4e4e7; border: 2px solid #a1a1aa; border-radius: 16px; padding: 12px; }
+.theme-bento_synth .cover-placeholder { position: absolute; inset: 12px; border-radius: 8px; background: #d4d4d8; color: #18181b; display: flex; align-items: center; justify-content: center; font-size: 32px; }
+.theme-bento_synth .cover-art { position: relative; z-index: 2; width: 100%; height: 100%; border-radius: 8px; object-fit: cover; }
+.theme-bento_synth .bento-main { background: #f4f4f5; border: 2px solid #a1a1aa; border-radius: 16px; padding: 20px 24px; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.theme-bento_synth .theme-badge { font-family: "Space Mono", monospace; font-size: 11px; font-weight: 800; color: #ea580c; margin-bottom: 4px; }
+.theme-bento_synth .track-title { font-family: "Space Mono", var(--standard-font) !important; font-size: 24px; color: #18181b !important; text-shadow: none; }
+.theme-bento_synth .artist-name { font-size: 15px; color: #52525b; }
+.theme-bento_synth .progress-bar-container { background: #d4d4d8; }
+.theme-bento_synth .progress-bar-fill { background: #f97316; }
+.theme-bento_synth .time-display { color: #18181b; font-family: "Space Mono", monospace; }
+.theme-bento_synth .bento-knob { background: #18181b; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.theme-bento_synth .orange-dial { width: 42px; height: 42px; border-radius: 50%; background: #f97316; border: 4px solid #ffffff; }
+.theme-bento_synth .rec-lbl { font-family: "Space Mono", monospace; font-size: 12px; font-weight: 800; color: #fb923c; }

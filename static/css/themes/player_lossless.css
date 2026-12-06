@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VARIANT THEME: PLAYER_LOSSLESS
+   ========================================================================== */
+.theme-player_lossless .cover-wrapper {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-player_lossless .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  border: 1px solid #333333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-player_lossless .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid #333333;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.5);
+  background: #18181b;
+}
+.theme-player_lossless .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-player_lossless .widget-card {
+  width: 860px; height: 188px; background: #121212;
+  border: 1.5px solid #2a2a2a; border-radius: 18px; box-shadow: 0 16px 36px rgba(0,0,0,0.55);
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px;
+}
+.theme-player_lossless .theme-badge {
+  font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #4ade80;
+  border: 1px solid rgba(74,222,128,0.45); padding: 2px 8px; border-radius: 4px;
+}
+.theme-player_lossless .track-title { font-size: 26px; color: #ffffff !important; }
+.theme-player_lossless .artist-name { font-size: 16px; color: #a3a3a3; }
+.theme-player_lossless .progress-bar-container { background: #333333; }
+.theme-player_lossless .progress-bar-fill { background: #22c55e; }
+.theme-player_lossless .time-display { color: #a3a3a3; }
+.theme-player_lossless .sound-bars span { background: #22c55e; }

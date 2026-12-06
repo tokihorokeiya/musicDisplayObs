@@ -1,0 +1,29 @@
+/* ==========================================================================
+   VARIANT THEME: VINYL_PICTURE
+   ========================================================================== */
+.theme-vinyl_picture .widget-card {
+  width: 880px; height: 194px; background: #18181b;
+  border: 1.5px solid rgba(255,255,255,0.16); border-radius: 24px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.5);
+  display: flex; align-items: center; padding: 22px 28px; gap: 26px;
+}
+.theme-vinyl_picture .pic-vinyl-wrap { position: relative; width: 204px; height: 142px; flex-shrink: 0; display: flex; align-items: center; }
+.theme-vinyl_picture .pic-disc {
+  position: absolute; right: 0; width: 132px; height: 132px; border-radius: 50%;
+  background: radial-gradient(circle, #f472b6 0 26px, rgba(244,114,182,0.36) 27px 42px, rgba(255,255,255,0.22) 43px 45px, rgba(244,114,182,0.3) 46px 66px);
+  border: 2px solid rgba(255,255,255,0.5); display: flex; align-items: center; justify-content: center;
+  animation: vSpinPic 9s linear infinite; animation-play-state: paused;
+}
+.theme-vinyl_picture .widget-card.playing .pic-disc { animation-play-state: running; }
+@keyframes vSpinPic { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.theme-vinyl_picture .vinyl-center { width: 46px; height: 46px; border-radius: 50%; background-size: cover; background-position: center; border: 2px solid #fff; }
+.theme-vinyl_picture .spindle-hole { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: #18181b; border: 1.5px solid #fff; }
+.theme-vinyl_picture .pic-sleeve { position: relative; z-index: 2; width: 140px; height: 140px; border-radius: 10px; overflow: hidden; box-shadow: 6px 0 18px rgba(0,0,0,0.65); background: #27272a; }
+.theme-vinyl_picture .cover-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 36px; color: #f472b6; }
+.theme-vinyl_picture .cover-art { position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; }
+.theme-vinyl_picture .info-box { flex: 1; min-width: 0; }
+.theme-vinyl_picture .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #f472b6; }
+.theme-vinyl_picture .track-title { font-size: 26px; color: #ffffff !important; }
+.theme-vinyl_picture .artist-name { font-size: 16px; color: #a1a1aa; margin-top: 2px; }
+.theme-vinyl_picture .progress-bar-fill { background: linear-gradient(90deg, #ec4899, #f472b6); }
+.theme-vinyl_picture .sound-bars span { background: #f472b6; }

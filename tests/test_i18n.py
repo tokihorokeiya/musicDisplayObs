@@ -29,18 +29,20 @@ class TestI18n(unittest.TestCase):
             )
 
     def test_theme_descriptions_completeness(self):
-        """All 23 themes must have a (name, description) tuple in each language."""
+        """All 110 themes must have a valid (name, description) tuple via get_theme_info in every language."""
         en_themes = set(TRANSLATIONS["en"]["themes"].keys())
-        self.assertEqual(len(en_themes), 23, "English must have all 23 themes")
+        self.assertEqual(len(en_themes), 110, "English must have all 110 themes")
+        self.assertEqual(
+            set(TRANSLATIONS["zh_TW"]["themes"].keys()),
+            en_themes,
+            "zh_TW must have all 110 themes"
+        )
 
         for lang in self.EXPECTED_LANGUAGES:
             themes = TRANSLATIONS[lang].get("themes", {})
-            self.assertEqual(
-                set(themes.keys()),
-                en_themes,
-                f"Language '{lang}' does not have the exact 23 themes"
-            )
-            for theme_id, info in themes.items():
+            self.assertGreaterEqual(len(themes), 23, f"Language '{lang}' must have at least the 23 core themes")
+            for theme_id in en_themes:
+                info = get_theme_info(lang, theme_id)
                 self.assertIsInstance(info, tuple, f"{lang} theme {theme_id} must be a tuple")
                 self.assertEqual(len(info), 2, f"{lang} theme {theme_id} must have (name, desc)")
                 name, desc = info

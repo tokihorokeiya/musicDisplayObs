@@ -1,0 +1,64 @@
+/* ==========================================================================
+   VARIANT THEME: HD_NOTEBOOK
+   ========================================================================== */
+.theme-hd_notebook .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-hd_notebook .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px 5px 16px 7px;
+  border: 3px solid #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-hd_notebook .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px 5px 16px 7px;
+  object-fit: cover;
+  border: 3px solid #1e293b;
+  box-shadow: 4px 4px 0 #1e293b;
+  background: #18181b;
+}
+.theme-hd_notebook .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-hd_notebook .widget-card {
+  width: 860px; height: 194px; background: #fffdf7;
+  border: 3.5px solid #1e293b; border-radius: 22px 8px 24px 10px; box-shadow: 7px 7px 0 #1e293b;
+  display: flex; align-items: center; padding: 24px 30px 24px 36px; gap: 24px; position: relative; overflow: hidden;
+}
+.theme-hd_notebook .nb-lines {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image: repeating-linear-gradient(0deg, transparent, transparent 25px, rgba(100,116,139,0.22) 26px);
+}
+.theme-hd_notebook .nb-margin { position: absolute; left: 22px; top: 0; bottom: 0; width: 2px; background: rgba(244,63,94,0.4); }
+.theme-hd_notebook .cover-wrapper { transform: rotate(-2.5deg); }
+.theme-hd_notebook .theme-badge { font-size: 12px; font-weight: 800; color: #e11d48; }
+.theme-hd_notebook .track-title {
+  font-size: 25px; color: #0f172a !important; text-shadow: none;
+  background: linear-gradient(transparent 48%, #fef08a 48%); padding: 0 6px;
+}
+.theme-hd_notebook .artist-name { font-size: 15px; color: #475569; }
+.theme-hd_notebook .progress-bar-container { background: #e2e8f0; border: 2px solid #1e293b; height: 10px; border-radius: 99px; }
+.theme-hd_notebook .progress-bar-fill { background: #38bdf8; }
+.theme-hd_notebook .time-display { color: #1e293b; font-weight: 800; }
+.theme-hd_notebook .sound-bars span { background: #e11d48; }

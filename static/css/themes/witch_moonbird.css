@@ -1,0 +1,59 @@
+/* ==========================================================================
+   VARIANT THEME: WITCH_MOONBIRD
+   ========================================================================== */
+.theme-witch_moonbird .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-witch_moonbird .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-witch_moonbird .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 8px 18px rgba(15,23,42,0.25);
+  background: #18181b;
+}
+.theme-witch_moonbird .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-witch_moonbird .widget-card {
+  width: 900px; height: 194px;
+  background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 52%, #1e3a6d 100%);
+  border: 3px solid #ffffff; outline: 1.5px solid #f6d38b; outline-offset: -9px;
+  border-radius: 34px; padding: 20px 26px; box-shadow: 0 14px 32px rgba(15,23,42,0.35);
+}
+.theme-witch_moonbird .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-witch_moonbird .cover-placeholder { background: #1e3a6d; color: #fef3c7; }
+.theme-witch_moonbird .theme-badge { background: rgba(251,207,232,0.9); color: #831843; font-size: 11px; font-weight: 800; padding: 3px 11px; border-radius: 99px; }
+.theme-witch_moonbird .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #0f172a !important; text-shadow: none; }
+.theme-witch_moonbird .artist-name { font-size: 15px; color: #334155; }
+.theme-witch_moonbird .progress-bar-container { background: rgba(255,255,255,0.75); height: 6px; border-radius: 99px; }
+.theme-witch_moonbird .progress-bar-fill { background: linear-gradient(90deg, #1e3a6d, #f59e0b); border-radius: 99px; }
+.theme-witch_moonbird .time-display { color: #1e293b; font-weight: 800; }
+.theme-witch_moonbird .sound-bars span { background: #f59e0b; }
+.theme-witch_moonbird .prop-moonbird { width: 116px; height: 122px; flex-shrink: 0; }

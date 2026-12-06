@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VARIANT THEME: HD_WATERCOLOR
+   ========================================================================== */
+.theme-hd_watercolor .cover-wrapper {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-hd_watercolor .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-hd_watercolor .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.14);
+  background: #18181b;
+}
+.theme-hd_watercolor .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-hd_watercolor .widget-card {
+  width: 860px; height: 192px;
+  background: radial-gradient(circle at 16% 24%, rgba(251,146,60,0.32), transparent 48%),
+              radial-gradient(circle at 84% 76%, rgba(56,189,248,0.32), transparent 52%),
+              #fffbf5;
+  border: 2.5px solid #cbd5e1; border-radius: 16px; box-shadow: 0 12px 28px rgba(0,0,0,0.14);
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px;
+}
+.theme-hd_watercolor .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #ea580c; }
+.theme-hd_watercolor .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #334155 !important; text-shadow: none; }
+.theme-hd_watercolor .artist-name { font-size: 15px; color: #64748b; }
+.theme-hd_watercolor .progress-bar-container { background: rgba(100,116,139,0.2); height: 7px; }
+.theme-hd_watercolor .progress-bar-fill { background: linear-gradient(90deg, #fb923c, #f472b6, #38bdf8); }
+.theme-hd_watercolor .time-display { color: #475569; }
+.theme-hd_watercolor .sound-bars span { background: #f472b6; }

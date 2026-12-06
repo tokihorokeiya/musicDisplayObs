@@ -1,0 +1,54 @@
+/* ==========================================================================
+   VARIANT THEME: PLAYER_SLICE
+   ========================================================================== */
+.theme-player_slice .cover-wrapper {
+  position: relative;
+  width: 184px;
+  height: 184px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-player_slice .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-player_slice .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: none;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-player_slice .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-player_slice .widget-card {
+  width: 850px; height: 184px; background: #18181b;
+  border: 1.5px solid rgba(255,255,255,0.14); border-radius: 24px; overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.55); display: flex; align-items: center; padding: 0; gap: 0;
+}
+.theme-player_slice .info-box { padding: 22px 30px; }
+.theme-player_slice .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #fb7185; }
+.theme-player_slice .track-title { font-size: 26px; color: #ffffff !important; }
+.theme-player_slice .artist-name { font-size: 16px; color: #a1a1aa; }
+.theme-player_slice .progress-bar-fill { background: linear-gradient(90deg, #fb7185, #fb923c); }
+.theme-player_slice .sound-bars span { background: #fb7185; }

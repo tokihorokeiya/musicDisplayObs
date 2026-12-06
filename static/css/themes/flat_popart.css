@@ -1,0 +1,59 @@
+/* ==========================================================================
+   VARIANT THEME: FLAT_POPART
+   ========================================================================== */
+.theme-flat_popart .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-flat_popart .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  border: 3.5px solid #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-flat_popart .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 3.5px solid #0f172a;
+  box-shadow: 4px 4px 0 #0f172a;
+  background: #18181b;
+}
+.theme-flat_popart .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-flat_popart .widget-card {
+  width: 860px; height: 190px; background: #06b6d4;
+  border: 4px solid #0f172a; border-radius: 8px; box-shadow: 9px 9px 0 #ec4899;
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px; position: relative; overflow: hidden;
+}
+.theme-flat_popart .pop-dots {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(15,23,42,0.18) 2px, transparent 2px); background-size: 10px 10px;
+}
+.theme-flat_popart .theme-badge { background: #facc15; color: #0f172a; border: 2.5px solid #0f172a; font-size: 11px; font-weight: 900; padding: 2px 10px; }
+.theme-flat_popart .track-title { font-size: 27px; font-weight: 900; color: #ffffff !important; text-shadow: 3px 3px 0 #0f172a; }
+.theme-flat_popart .artist-name { font-size: 16px; color: #0f172a; font-weight: 800; }
+.theme-flat_popart .progress-bar-container { background: #0f172a; height: 10px; }
+.theme-flat_popart .progress-bar-fill { background: #facc15; }
+.theme-flat_popart .time-display { color: #0f172a; font-weight: 900; }
+.theme-flat_popart .sound-bars span { background: #facc15; }

@@ -1,0 +1,57 @@
+/* ==========================================================================
+   VARIANT THEME: PX_RPG
+   ========================================================================== */
+.theme-px_rpg .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-px_rpg .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-px_rpg .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 4px 4px 0 #0f172a;
+  background: #18181b;
+}
+.theme-px_rpg .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-px_rpg .widget-card {
+  width: 860px; height: 192px;
+  background: linear-gradient(180deg, #1d4ed8 0%, #1e3a8a 100%);
+  border: 4px solid #ffffff; outline: 4px solid #0f172a; border-radius: 4px;
+  box-shadow: inset 0 0 0 4px #1e40af;
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px;
+}
+.theme-px_rpg .theme-badge { font-family: "Space Mono", monospace; font-size: 12px; font-weight: 700; color: #fde047; }
+.theme-px_rpg .track-title { font-family: "Space Mono", var(--standard-font) !important; font-size: 24px; color: #ffffff !important; text-shadow: 3px 3px 0 #0f172a; }
+.theme-px_rpg .artist-name { font-family: "Space Mono", var(--standard-font) !important; font-size: 15px; color: #bfdbfe; }
+.theme-px_rpg .progress-bar-container { background: #0f172a; border: 2.5px solid #ffffff; border-radius: 0; height: 12px; }
+.theme-px_rpg .progress-bar-fill { background: #4ade80; border-radius: 0; }
+.theme-px_rpg .time-display { color: #fde047; font-family: "Space Mono", monospace; }
+.theme-px_rpg .sound-bars span { background: #fde047; border-radius: 0; }

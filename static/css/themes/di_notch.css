@@ -1,0 +1,57 @@
+/* ==========================================================================
+   VARIANT THEME: DI_NOTCH
+   ========================================================================== */
+.theme-di_notch .cover-wrapper {
+  position: relative;
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-di_notch .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  border: 1.5px solid rgba(56,189,248,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-di_notch .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 1.5px solid rgba(56,189,248,0.4);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+  background: #18181b;
+}
+.theme-di_notch .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-di_notch .widget-card {
+  width: 830px; height: 126px; background: #050507;
+  border: 1.5px solid rgba(255,255,255,0.18); border-top: none;
+  border-radius: 0 0 44px 44px; box-shadow: 0 16px 36px rgba(0,0,0,0.6);
+  display: flex; align-items: center; padding: 14px 36px; gap: 20px;
+}
+.theme-di_notch .top-row { display: none; }
+.theme-di_notch .track-title { font-size: 22px; color: #ffffff !important; }
+.theme-di_notch .artist-name { font-size: 14px; color: #94a3b8; }
+.theme-di_notch .progress-section { margin-top: 6px; }
+.theme-di_notch .progress-bar-container { background: rgba(255,255,255,0.16); height: 5px; }
+.theme-di_notch .progress-bar-fill { background: #38bdf8; }
+.theme-di_notch .sound-bars { height: 26px; }
+.theme-di_notch .sound-bars span { width: 4px; background: #38bdf8; }

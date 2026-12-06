@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VARIANT THEME: ROYAL_VELVET_BERET
+   ========================================================================== */
+.theme-royal_velvet_beret .cover-wrapper {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-royal_velvet_beret .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  border: 3px solid #f5d996;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-royal_velvet_beret .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 3px solid #f5d996;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+  background: #18181b;
+}
+.theme-royal_velvet_beret .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-royal_velvet_beret .widget-card {
+  width: 870px; height: 168px;
+  background: linear-gradient(135deg, #4a3569 0%, #2b1d40 100%);
+  border: 3px solid #f8f6f2; border-bottom: 8px solid #d4af68; border-radius: 24px;
+  padding: 18px 28px; box-shadow: 0 14px 30px rgba(0,0,0,0.45);
+}
+.theme-royal_velvet_beret .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-royal_velvet_beret .cover-placeholder { background: #2f2147; color: #f5d996; }
+.theme-royal_velvet_beret .theme-badge { font-family: "Cinzel", Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #f5d996; }
+.theme-royal_velvet_beret .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 25px; color: #ffffff !important; }
+.theme-royal_velvet_beret .artist-name { font-size: 15px; color: #d8c8e8; }
+.theme-royal_velvet_beret .progress-bar-container { background: rgba(255,255,255,0.2); height: 6px; border-radius: 99px; }
+.theme-royal_velvet_beret .progress-bar-fill { background: linear-gradient(90deg, #f5d996, #7dc7e3); border-radius: 99px; }
+.theme-royal_velvet_beret .time-display { color: #f5d996; }
+.theme-royal_velvet_beret .sound-bars span { background: #7dc7e3; }

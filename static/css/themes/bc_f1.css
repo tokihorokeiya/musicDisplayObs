@@ -1,0 +1,56 @@
+/* ==========================================================================
+   VARIANT THEME: BC_F1
+   ========================================================================== */
+.theme-bc_f1 .cover-wrapper {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-bc_f1 .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  border: 2px solid rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-bc_f1 .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.2);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.45);
+  background: #18181b;
+}
+.theme-bc_f1 .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-bc_f1 .widget-card {
+  width: 890px; height: 146px; background: #111318;
+  border-top: 4px solid #ef4444; border-right: 1.5px solid rgba(255,255,255,0.18);
+  border-radius: 0 20px 0 20px; box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+  display: flex; align-items: center; padding: 18px 28px; gap: 22px;
+}
+.theme-bc_f1 .theme-badge { font-family: "Space Mono", monospace; font-size: 11px; color: #4ade80; font-weight: 700; }
+.theme-bc_f1 .track-title { font-size: 25px; font-style: italic; font-weight: 800; color: #ffffff !important; }
+.theme-bc_f1 .artist-name { font-size: 15px; color: #9ca3af; }
+.theme-bc_f1 .progress-bar-container { background: rgba(255,255,255,0.15); height: 7px; }
+.theme-bc_f1 .progress-bar-fill { background: linear-gradient(90deg, #22c55e, #eab308, #ef4444); }
+.theme-bc_f1 .time-display { color: #ffffff; font-family: "Space Mono", monospace; }
+.theme-bc_f1 .sound-bars span { background: #ef4444; }

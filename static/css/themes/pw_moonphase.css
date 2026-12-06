@@ -1,0 +1,57 @@
+/* ==========================================================================
+   VARIANT THEME: PW_MOONPHASE
+   ========================================================================== */
+.theme-pw_moonphase .cover-wrapper {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-pw_moonphase .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid #e9d5ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-pw_moonphase .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #e9d5ff;
+  box-shadow: 0 0 22px rgba(192,132,252,0.45);
+  background: #18181b;
+}
+.theme-pw_moonphase .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-pw_moonphase .widget-card {
+  width: 870px; height: 194px;
+  background: linear-gradient(135deg, #1e1035 0%, #2e1065 100%);
+  border: 2.5px solid #e9d5ff; border-radius: 26px;
+  box-shadow: inset 0 0 0 6px rgba(233,213,255,0.12), 0 16px 36px rgba(0,0,0,0.5);
+  display: flex; align-items: center; padding: 24px 30px; gap: 26px;
+}
+.theme-pw_moonphase .theme-badge { font-family: "Cinzel", Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; color: #e9d5ff; }
+.theme-pw_moonphase .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #ffffff !important; }
+.theme-pw_moonphase .artist-name { font-size: 15px; color: #d8b4fe; }
+.theme-pw_moonphase .progress-bar-container { background: rgba(255,255,255,0.16); }
+.theme-pw_moonphase .progress-bar-fill { background: linear-gradient(90deg, #c084fc, #ffffff); }
+.theme-pw_moonphase .time-display { color: #e9d5ff; }
+.theme-pw_moonphase .sound-bars span { background: #e9d5ff; }

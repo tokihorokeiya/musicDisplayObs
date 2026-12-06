@@ -1,0 +1,66 @@
+/* ==========================================================================
+   VARIANT THEME: EURO_1789_SPLIT
+   ========================================================================== */
+.theme-euro_1789_split .cover-wrapper {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-euro_1789_split .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  border: 2.5px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-euro_1789_split .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2.5px solid #cbd5e1;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-euro_1789_split .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-euro_1789_split .widget-card {
+  width: 900px; height: 192px; border: 3px solid #232834; border-radius: 16px; overflow: hidden;
+  display: flex; align-items: stretch; box-shadow: 0 14px 32px rgba(0,0,0,0.45);
+}
+.theme-euro_1789_split .split-left {
+  width: 194px; background: linear-gradient(160deg, #232834 0%, #14171f 100%);
+  border-right: 6px solid #a61c2b; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.theme-euro_1789_split .cover-placeholder { background: #1e232e; color: #e2e8f0; }
+.theme-euro_1789_split .split-right {
+  flex: 1; min-width: 0; padding: 20px 24px; display: flex; align-items: center; gap: 16px;
+  background-color: #f7f5f0;
+  background-image: linear-gradient(45deg, #ece8df 25%, transparent 25%), linear-gradient(-45deg, #ece8df 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #ece8df 75%), linear-gradient(-45deg, transparent 75%, #ece8df 75%);
+  background-size: 32px 32px; background-position: 0 0, 0 16px, 16px -16px, -16px 0;
+}
+.theme-euro_1789_split .theme-badge { background: #a61c2b; color: #ffffff; font-family: Georgia, serif; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 4px; }
+.theme-euro_1789_split .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 25px; color: #171a22 !important; text-shadow: none; }
+.theme-euro_1789_split .artist-name { font-size: 15px; color: #525a6b; }
+.theme-euro_1789_split .progress-bar-container { background: #d6d0c4; height: 6px; }
+.theme-euro_1789_split .progress-bar-fill { background: #1e232e; }
+.theme-euro_1789_split .time-display { color: #1e232e; }
+.theme-euro_1789_split .sound-bars span { background: #a61c2b; }
+.theme-euro_1789_split .prop-beer-pipe { width: 120px; height: 114px; flex-shrink: 0; }

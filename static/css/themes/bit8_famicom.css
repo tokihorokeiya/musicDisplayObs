@@ -1,0 +1,56 @@
+/* ==========================================================================
+   VARIANT THEME: BIT8_FAMICOM
+   ========================================================================== */
+.theme-bit8_famicom .cover-wrapper {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-bit8_famicom .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: 3.5px solid #7f1d1d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-bit8_famicom .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 3.5px solid #7f1d1d;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-bit8_famicom .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-bit8_famicom .widget-card {
+  width: 860px; height: 192px; background: #f5f0e1;
+  border: 5px solid #7f1d1d; border-radius: 10px;
+  box-shadow: inset 0 0 0 5px #d4af37, 0 12px 28px rgba(0,0,0,0.35);
+  display: flex; align-items: center; padding: 24px 28px; gap: 24px;
+}
+.theme-bit8_famicom .theme-badge { background: #7f1d1d; color: #fef3c7; font-family: "Space Mono", monospace; font-size: 11px; font-weight: 800; padding: 3px 9px; }
+.theme-bit8_famicom .track-title { font-family: "Space Mono", var(--standard-font) !important; font-size: 25px; font-weight: 900; color: #7f1d1d !important; text-shadow: none; }
+.theme-bit8_famicom .artist-name { font-size: 15px; color: #92400e; }
+.theme-bit8_famicom .progress-bar-container { background: #e7dcc8; border: 2.5px solid #7f1d1d; border-radius: 0; height: 11px; }
+.theme-bit8_famicom .progress-bar-fill { background: #b91c1c; border-radius: 0; }
+.theme-bit8_famicom .time-display { color: #7f1d1d; font-family: "Space Mono", monospace; font-weight: 800; }
+.theme-bit8_famicom .sound-bars span { background: #b91c1c; border-radius: 0; }

@@ -1,0 +1,57 @@
+/* ==========================================================================
+   VARIANT THEME: EURO_MATCHBOX
+   ========================================================================== */
+.theme-euro_matchbox .cover-wrapper {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-euro_matchbox .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  border: 2.5px solid #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-euro_matchbox .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 2.5px solid #9ca3af;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-euro_matchbox .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-euro_matchbox .widget-card {
+  width: 870px; height: 190px; background: #e5e5e0;
+  border: 3.5px solid #1f2937; border-radius: 6px; overflow: hidden;
+  display: flex; align-items: stretch; padding: 0;
+}
+.theme-euro_matchbox .match-left { width: 184px; background: #1f2937; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.theme-euro_matchbox .cover-placeholder { background: #374151; color: #e5e7eb; }
+.theme-euro_matchbox .info-box { padding: 24px 30px; }
+.theme-euro_matchbox .theme-badge { font-family: "Cinzel", Georgia, serif; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #4b5563; margin-bottom: 4px; }
+.theme-euro_matchbox .track-title { font-family: "Playfair Display", Georgia, var(--standard-font) !important; font-size: 26px; color: #111827 !important; text-shadow: none; }
+.theme-euro_matchbox .artist-name { font-size: 15px; color: #4b5563; }
+.theme-euro_matchbox .progress-bar-container { background: #cbd5e1; height: 6px; }
+.theme-euro_matchbox .progress-bar-fill { background: #1f2937; }
+.theme-euro_matchbox .time-display { color: #1f2937; }

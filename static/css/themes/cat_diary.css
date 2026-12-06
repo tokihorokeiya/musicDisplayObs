@@ -1,0 +1,65 @@
+/* ==========================================================================
+   VARIANT THEME: CAT_DIARY
+   ========================================================================== */
+.theme-cat_diary .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cat_diary .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  border: 3px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cat_diary .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(59,130,246,0.18);
+  background: #18181b;
+}
+.theme-cat_diary .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cat_diary .widget-card {
+  width: 900px; height: 196px;
+  background-color: #eef8fe;
+  background-image: linear-gradient(135deg, rgba(159,221,252,0.38) 25%, transparent 25%), linear-gradient(225deg, rgba(159,221,252,0.38) 25%, transparent 25%), linear-gradient(45deg, rgba(159,221,252,0.38) 25%, transparent 25%), linear-gradient(315deg, rgba(159,221,252,0.38) 25%, transparent 25%);
+  background-position: 18px 0, 18px 0, 0 0, 0 0; background-size: 36px 36px;
+  border: 3px solid #ffffff; border-radius: 30px; padding: 20px 26px 20px 44px; position: relative;
+}
+.theme-cat_diary .binder-rings { position: absolute; left: 12px; top: 26px; bottom: 26px; display: flex; flex-direction: column; justify-content: space-between; }
+.theme-cat_diary .binder-rings span { width: 20px; height: 10px; border-radius: 99px; background: #ffffff; border: 2.5px solid #7dd3fc; display: block; }
+.theme-cat_diary .main-inner { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-cat_diary .cover-placeholder { background: #e0f2fe; color: #3898d4; }
+.theme-cat_diary .info-box {
+  background: rgba(255,255,255,0.88); border: 2px solid #bae6fd; border-radius: 20px; padding: 16px 22px;
+}
+.theme-cat_diary .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #3898d4; }
+.theme-cat_diary .track-title { font-size: 24px; color: #2c527a !important; text-shadow: none; }
+.theme-cat_diary .artist-name { font-size: 15px; color: #6694ba; }
+.theme-cat_diary .progress-bar-container { background: #e0f2fe; height: 7px; border-radius: 99px; }
+.theme-cat_diary .progress-bar-fill { background: linear-gradient(90deg, #7dd3fc, #60a5fa); border-radius: 99px; }
+.theme-cat_diary .time-display { color: #4a769e; }
+.theme-cat_diary .sound-bars span { background: #7dd3fc; }
+.theme-cat_diary .prop-cat-pen { width: 38px; height: 108px; transform: rotate(10deg); flex-shrink: 0; }

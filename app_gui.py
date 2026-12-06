@@ -5,6 +5,7 @@ import sys
 import subprocess
 import webbrowser
 import threading
+import queue
 import tempfile
 import time
 import tkinter as tk
@@ -14,7 +15,7 @@ import pystray
 from pystray import MenuItem as item
 
 # Native Windows OLE drag-and-drop into OBS Studio
-from ole_drag import setup_native_drag_and_drop
+from ole_drag import setup_native_drag_and_drop, is_drag_in_progress, flush_released_com_objects
 from i18n import get_text, get_theme_info, TRANSLATIONS
 from config import save_config
 from updater import (
@@ -51,7 +52,94 @@ THEME_IDS = [
     "belmore",
     "shizuru",
     "nyaru",
-    "keiya"
+    "keiya",
+    "glass_prism",
+    "glass_aurora",
+    "glass_obsidian",
+    "cyber_katana",
+    "cyber_corp",
+    "cyber_outrun",
+    "vinyl_picture",
+    "vinyl_walnut",
+    "vinyl_floating",
+    "pill_air",
+    "pill_split",
+    "pill_edgeglow",
+    "cass_clear",
+    "cass_citypop",
+    "cass_boombox",
+    "bc_news",
+    "bc_esports",
+    "bc_f1",
+    "kawaii_milk",
+    "kawaii_magic",
+    "kawaii_tama",
+    "player_ambient",
+    "player_lossless",
+    "player_slice",
+    "lofi_rain",
+    "lofi_receipt",
+    "lofi_polaroid",
+    "di_wave",
+    "di_daylight",
+    "di_notch",
+    "min_gallery",
+    "min_hairline",
+    "min_zen",
+    "swiss_bauhaus",
+    "swiss_red",
+    "swiss_timetable",
+    "ed_vogue",
+    "ed_bookplate",
+    "ed_film",
+    "hd_notebook",
+    "hd_watercolor",
+    "hd_chalkboard",
+    "retro_silver",
+    "retro_nixie",
+    "retro_sunset",
+    "px_rpg",
+    "px_cozy",
+    "px_shmup",
+    "flat_brutal",
+    "flat_popart",
+    "flat_pastel",
+    "bit8_dmg",
+    "bit8_famicom",
+    "bit8_tracker",
+    "bento_light",
+    "bento_synth",
+    "bento_obsidian",
+    "euro_noir",
+    "euro_coaster",
+    "euro_matchbox",
+    "pw_ivory",
+    "pw_moonphase",
+    "pw_botanical",
+    "cat_patisserie",
+    "cat_locket",
+    "cat_minimal",
+    "kn_aegis",
+    "kn_cockpit",
+    "kn_relic",
+    "euro_1789_ivory",
+    "euro_1789_officer",
+    "euro_1789_split",
+    "cat_diary",
+    "cat_perfume",
+    "cat_argyle",
+    "pw_astro_split",
+    "pw_kimono",
+    "pw_lunar_bar",
+    "arcade_pop_graph",
+    "arcade_pop_houndstooth",
+    "arcade_pop_cloud",
+    "witch_astrolabe",
+    "witch_moonbird",
+    "witch_observatory",
+    "royal_tartan_sash",
+    "royal_ivory_parlor",
+    "royal_velvet_beret"
 ]
 
 # -------------------------------------------------------------
@@ -205,7 +293,7 @@ class UpdateDialog(ctk.CTkToplevel):
                 self.log_box.see("end")
                 self.log_box.configure(state="disabled")
         if threading.current_thread() is not threading.main_thread():
-            self.after(0, _append)
+            self.parent_gui._post_to_ui(_append)
         else:
             _append()
 
@@ -418,11 +506,17 @@ class UpdateDialog(ctk.CTkToplevel):
             url = self.info.get("html_url") or self.info.get("release_url")
         webbrowser.open(url)
 
+    def _dispatch_dialog_ui(self, fn):
+        def _safe():
+            if self.winfo_exists():
+                fn()
+        self.parent_gui._post_to_ui(_safe)
+
     def _start_check(self):
         self.log("正在連線至 GitHub Releases API 檢查更新...")
         def _bg():
             info = check_github_update()
-            self.after(0, lambda: self._on_check_finished(info))
+            self._dispatch_dialog_ui(lambda: self._on_check_finished(info))
         threading.Thread(target=_bg, daemon=True).start()
 
     def _on_check_finished(self, info):
@@ -498,36 +592,36 @@ class UpdateDialog(ctk.CTkToplevel):
                     def _progress_cb(pct, downloaded, total, speed_str=""):
                         cur_mb = downloaded / (1024 * 1024)
                         tot_mb = total / (1024 * 1024)
-                        self.after(0, lambda: self._update_download_progress(pct, cur_mb, tot_mb, speed_str))
+                        self._dispatch_dialog_ui(lambda: self._update_download_progress(pct, cur_mb, tot_mb, speed_str))
 
                     download_file_with_progress(asset_url, zip_path, progress_callback=_progress_cb, log_callback=self.log)
 
-                    self.after(0, lambda: self.progress_label.configure(text=self._t("update_extracting", "下載完成！正在驗證並解壓縮檔案...")))
+                    self._dispatch_dialog_ui(lambda: self.progress_label.configure(text=self._t("update_extracting", "下載完成！正在驗證並解壓縮檔案...")))
                     src_app_dir = extract_and_validate_zip(zip_path, extract_dir, log_callback=self.log)
 
-                    self.after(0, lambda: self.progress_label.configure(text=self._t("update_applying", "解壓縮完成！正在套用更新並重啟程式...")))
+                    self._dispatch_dialog_ui(lambda: self.progress_label.configure(text=self._t("update_applying", "解壓縮完成！正在套用更新並重啟程式...")))
                     self.log("所有更新檔案已就緒，即將重啟程式...")
                     time.sleep(1.0)
                     apply_frozen_update(src_app_dir, target_app_dir=self.parent_gui.base_dir, zip_path=zip_path, log_callback=self.log)
 
                 elif is_git_repo(self.parent_gui.base_dir):
                     self.log("檢測到目前執行於 Git 原始碼目錄環境。")
-                    self.after(0, lambda: self.progress_label.configure(text=self._t("update_git_pulling", "正在透過 git pull 更新程式碼...")))
+                    self._dispatch_dialog_ui(lambda: self.progress_label.configure(text=self._t("update_git_pulling", "正在透過 git pull 更新程式碼...")))
                     success, msg = apply_git_update(self.parent_gui.base_dir, log_callback=self.log)
                     if not success:
                         raise RuntimeError(f"Git pull 失敗: {msg}")
 
                     self.log("程式碼更新完成！即將重新啟動應用程式...")
-                    self.after(0, lambda: self.progress_label.configure(text=self._t("update_restarting", "更新完成！正在重啟...")))
+                    self._dispatch_dialog_ui(lambda: self.progress_label.configure(text=self._t("update_restarting", "更新完成！正在重啟...")))
                     time.sleep(1.0)
-                    self.after(0, self._relaunch_app)
+                    self._dispatch_dialog_ui(self._relaunch_app)
                 else:
                     self.log("環境無法自動替換，正在為您開啟 GitHub 頁面手動下載...")
                     webbrowser.open(self.info.get("html_url", "https://github.com/tokihorokeiya/musicDisplayObs/releases"))
             except Exception as e:
                 err_msg = str(e)
                 self.log(f"[嚴重錯誤] 更新作業中斷: {err_msg}")
-                self.after(0, lambda: self._on_update_error(err_msg))
+                self._dispatch_dialog_ui(lambda: self._on_update_error(err_msg))
 
         threading.Thread(target=_bg, daemon=True).start()
 
@@ -616,9 +710,45 @@ class AppGUI(ctk.CTk):
         self.gallery_url_entries = {}
         self.gallery_card_widgets = {}
 
+        self._ui_queue = queue.Queue()
+        self._media_lock = threading.Lock()
+        self._pending_media_data = None
+        self._ui_poll_timer = None
+
         self._build_ui()
         self.protocol("WM_DELETE_WINDOW", self._on_close)
         self.after(3000, self._check_update_background_quiet)
+        self._poll_ui_queue()
+
+    def _post_to_ui(self, fn):
+        """Thread-safe dispatch to the Tkinter main thread without cross-thread self.after()."""
+        self._ui_queue.put(fn)
+
+    def _poll_ui_queue(self):
+        try:
+            if not is_drag_in_progress():
+                flush_released_com_objects()
+
+                while True:
+                    try:
+                        fn = self._ui_queue.get_nowait()
+                    except queue.Empty:
+                        break
+                    try:
+                        fn()
+                    except Exception:
+                        pass
+
+                pending_media = None
+                with self._media_lock:
+                    if self._pending_media_data is not None:
+                        pending_media = self._pending_media_data
+                        self._pending_media_data = None
+                if pending_media is not None:
+                    self.update_media_display(pending_media)
+        finally:
+            if self.winfo_exists():
+                self._ui_poll_timer = self.after(50, self._poll_ui_queue)
 
     def _font(self, size, weight="normal"):
         return ctk.CTkFont(family=self.font_family, size=size, weight=weight)
@@ -1762,7 +1892,7 @@ class AppGUI(ctk.CTk):
                             self.port_entry.delete(0, "end")
                             self.port_entry.insert(0, str(self.config.get("port", 11150)))
                             self.show_inapp_toast(self._t("port_error_occupied", f"端口 {p} 無法使用或已被佔用！").format(port=p))
-                    self.after(0, _gui_update)
+                    self._post_to_ui(_gui_update)
 
                 if self.on_port_change_callback:
                     self.on_port_change_callback(p, _on_port_result)
@@ -1800,9 +1930,9 @@ class AppGUI(ctk.CTk):
     # -------------------------------------------------------------
     def update_media_display(self, media_data):
         """Called dynamically by backend observer whenever music plays/pauses."""
-        # Ensure thread-safety: dispatch to Tkinter main thread if called from async worker thread
-        if threading.current_thread() is not threading.main_thread():
-            self.after(0, self.update_media_display, media_data)
+        if threading.current_thread() is not threading.main_thread() or is_drag_in_progress():
+            with self._media_lock:
+                self._pending_media_data = media_data
             return
 
         self.latest_media_data = media_data
@@ -1930,7 +2060,7 @@ class AppGUI(ctk.CTk):
             try:
                 info = check_github_update()
                 if info.get("has_update"):
-                    self.after(0, lambda: self._show_update_available_banner(info))
+                    self._post_to_ui(lambda: self._show_update_available_banner(info))
             except Exception:
                 pass
         threading.Thread(target=_bg, daemon=True).start()
@@ -2071,7 +2201,7 @@ class AppGUI(ctk.CTk):
         threading.Thread(target=self.tray_icon.run, daemon=True).start()
 
     def _restore_from_tray(self, icon=None, item=None):
-        self.after(0, self._restore_main_window)
+        self._post_to_ui(self._restore_main_window)
 
     def _restore_main_window(self):
         self.deiconify()
@@ -2079,6 +2209,9 @@ class AppGUI(ctk.CTk):
         self.focus_force()
 
     def _full_exit(self, icon=None, item=None):
+        if threading.current_thread() is not threading.main_thread():
+            self._post_to_ui(self._full_exit)
+            return
         if self.tray_icon:
             try:
                 self.tray_icon.stop()

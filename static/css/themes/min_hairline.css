@@ -1,0 +1,53 @@
+/* ==========================================================================
+   VARIANT THEME: MIN_HAIRLINE
+   ========================================================================== */
+.theme-min_hairline .cover-wrapper {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-min_hairline .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-min_hairline .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+  border: none;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.55);
+  background: #18181b;
+}
+.theme-min_hairline .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-min_hairline .widget-card {
+  width: 820px; height: 146px; background: transparent;
+  border-left: 3px solid #ffffff; padding: 12px 26px; display: flex; align-items: center; gap: 22px;
+}
+.theme-min_hairline .top-row { display: none; }
+.theme-min_hairline .track-title { font-size: 27px; font-weight: 600; color: #ffffff !important; text-shadow: 0 2px 12px rgba(0,0,0,0.85); }
+.theme-min_hairline .artist-name { font-size: 16px; color: #e2e8f0; text-shadow: 0 2px 8px rgba(0,0,0,0.85); }
+.theme-min_hairline .progress-bar-container { background: rgba(255,255,255,0.32); height: 3px; }
+.theme-min_hairline .progress-bar-fill { background: #ffffff; }
+.theme-min_hairline .time-display { color: #f8fafc; text-shadow: 0 2px 8px rgba(0,0,0,0.85); }

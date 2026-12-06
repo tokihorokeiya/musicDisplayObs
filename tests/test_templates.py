@@ -14,14 +14,14 @@ class TestTemplatesAndThemes(unittest.TestCase):
         cls.previews_dir = os.path.join(cls.base_dir, "static", "previews")
 
     def test_theme_list_consistency(self):
-        """Verify that server, GUI, and i18n all recognize the exact same 23 themes."""
+        """Verify that server, GUI, and i18n all recognize the exact same 110 themes."""
         server_themes = set(ALLOWED_THEMES)
         gui_themes = set(THEME_IDS)
         i18n_themes = set(TRANSLATIONS["en"]["themes"].keys())
 
         self.assertEqual(server_themes, gui_themes, "Mismatch between server and GUI themes")
         self.assertEqual(server_themes, i18n_themes, "Mismatch between server and i18n themes")
-        self.assertEqual(len(server_themes), 23, "Expected exactly 23 themes")
+        self.assertEqual(len(server_themes), 110, "Expected exactly 110 themes")
 
     def test_all_html_templates_exist(self):
         """Verify that each theme has a corresponding HTML template file."""

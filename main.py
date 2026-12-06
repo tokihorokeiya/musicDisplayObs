@@ -2,6 +2,7 @@ import asyncio
 import threading
 import sys
 import os
+import faulthandler
 
 from config import load_config, save_config
 from media_engine import MediaEngine
@@ -130,7 +131,18 @@ class AppCoordinator:
                 pass
 
 
+def _enable_crash_logging():
+    try:
+        base = os.path.dirname(sys.executable) if getattr(sys, "frozen", False) else os.path.dirname(os.path.abspath(__file__))
+        log_file = open(os.path.join(base, "crash.log"), "a", encoding="utf-8")
+        faulthandler.enable(file=log_file, all_threads=True)
+        return log_file
+    except Exception:
+        return None
+
+
 def main():
+    _crash_log = _enable_crash_logging()
     coordinator = AppCoordinator()
     coordinator.start()
 

@@ -1,0 +1,57 @@
+/* ==========================================================================
+   VARIANT THEME: SWISS_TIMETABLE
+   ========================================================================== */
+.theme-swiss_timetable .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-swiss_timetable .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: 2px solid #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-swiss_timetable .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 2px solid #111111;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-swiss_timetable .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-swiss_timetable .widget-card {
+  width: 870px; height: 182px; background: #ffffff;
+  border: 3px solid #111111; border-radius: 0;
+  display: flex; align-items: center; padding: 22px 26px; gap: 24px;
+}
+.theme-swiss_timetable .theme-badge { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; color: #dc2626; }
+.theme-swiss_timetable .track-title { font-size: 26px; font-weight: 800; color: #111111 !important; text-shadow: none; }
+.theme-swiss_timetable .artist-name { font-size: 15px; color: #52525b; }
+.theme-swiss_timetable .progress-bar-container { background: #e4e4e7; border-radius: 0; height: 6px; }
+.theme-swiss_timetable .progress-bar-fill { background: #dc2626; border-radius: 0; }
+.theme-swiss_timetable .time-display { color: #111111; font-weight: 800; }
+.theme-swiss_timetable .sbb-num {
+  border-left: 3px solid #111111; padding-left: 22px; font-size: 42px; font-weight: 900; color: #111111; line-height: 1;
+}

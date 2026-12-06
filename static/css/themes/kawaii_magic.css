@@ -1,0 +1,56 @@
+/* ==========================================================================
+   VARIANT THEME: KAWAII_MAGIC
+   ========================================================================== */
+.theme-kawaii_magic .cover-wrapper {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-kawaii_magic .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-kawaii_magic .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 0 18px rgba(192,132,252,0.45);
+  background: #18181b;
+}
+.theme-kawaii_magic .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-kawaii_magic .widget-card {
+  width: 860px; height: 192px;
+  background: linear-gradient(135deg, #f3e8ff 0%, #fae8ff 55%, #fef9c3 100%);
+  border: 3.5px solid #ffffff; outline: 2.5px solid #c084fc; border-radius: 40px;
+  display: flex; align-items: center; padding: 24px 28px; gap: 22px;
+}
+.theme-kawaii_magic .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #9333ea; }
+.theme-kawaii_magic .track-title { font-size: 25px; color: #581c87 !important; text-shadow: none; }
+.theme-kawaii_magic .artist-name { font-size: 15px; color: #7e22ce; }
+.theme-kawaii_magic .progress-bar-container { background: rgba(168,85,247,0.2); height: 8px; border-radius: 99px; }
+.theme-kawaii_magic .progress-bar-fill { background: linear-gradient(90deg, #c084fc, #f472b6, #facc15); border-radius: 99px; }
+.theme-kawaii_magic .time-display { color: #6b21a8; }
+.theme-kawaii_magic .sound-bars span { background: #a855f7; }

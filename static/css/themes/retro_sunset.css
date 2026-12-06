@@ -1,0 +1,59 @@
+/* ==========================================================================
+   VARIANT THEME: RETRO_SUNSET
+   ========================================================================== */
+.theme-retro_sunset .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-retro_sunset .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  border: 3px solid #451a03;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-retro_sunset .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 3px solid #451a03;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-retro_sunset .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-retro_sunset .widget-card {
+  width: 860px; height: 190px; background: #fefce8;
+  border: 3.5px solid #451a03; border-radius: 22px; overflow: hidden;
+  display: flex; align-items: center; padding: 24px 72px 24px 26px; gap: 24px; position: relative;
+}
+.theme-retro_sunset .groovy-stripes {
+  position: absolute; right: 0; top: 0; bottom: 0; width: 48px;
+  background: linear-gradient(90deg, #f59e0b 0 16px, #ea580c 16px 32px, #991b1b 32px 48px);
+}
+.theme-retro_sunset .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: #c2410c; }
+.theme-retro_sunset .track-title { font-size: 26px; color: #451a03 !important; text-shadow: none; }
+.theme-retro_sunset .artist-name { font-size: 15px; color: #92400e; }
+.theme-retro_sunset .progress-bar-container { background: #fde68a; height: 8px; }
+.theme-retro_sunset .progress-bar-fill { background: #ea580c; }
+.theme-retro_sunset .time-display { color: #78350f; }
+.theme-retro_sunset .sound-bars span { background: #ea580c; }
