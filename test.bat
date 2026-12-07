@@ -1,7 +1,7 @@
 @echo off
 title Run OBS Music Display Test Suite
 echo ===================================================
-echo Running Automated Unit & Integration Tests
+echo Running Automated Unit ^& Integration Tests
 echo ===================================================
 echo.
 

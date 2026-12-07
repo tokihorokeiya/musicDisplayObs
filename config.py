@@ -3,11 +3,14 @@ import sys
 import json
 import ctypes
 import locale
+import threading
 
 if getattr(sys, 'frozen', False):
     CONFIG_FILE = os.path.join(os.path.dirname(sys.executable), "config.json")
 else:
     CONFIG_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json")
+
+_CONFIG_LOCK = threading.Lock()
 
 def detect_system_language():
     """Checks the user's operating system display language first. Defaults to 'en' if not matched."""
@@ -43,10 +46,7 @@ def detect_system_language():
         except Exception:
             pass
         if not loc:
-            try:
-                loc = locale.getdefaultlocale()[0]
-            except Exception:
-                pass
+            loc = os.environ.get("LC_ALL") or os.environ.get("LANG") or ""
         if loc:
             loc_lower = loc.lower()
             if "zh" in loc_lower or "tw" in loc_lower or "hk" in loc_lower or "cht" in loc_lower:
@@ -61,6 +61,7 @@ def detect_system_language():
 
 DEFAULT_CONFIG = {
     "port": 11150,
+    "allow_lan": False,
     "language": detect_system_language(),
     "resolution_mode": "1920x700",
     "selected_theme": "glassmorphism",
@@ -77,22 +78,41 @@ def load_config():
                 data = json.load(f)
                 if isinstance(data, dict):
                     config = DEFAULT_CONFIG.copy()
-                    if "port" in data:
+                    sanitized = dict(data)
+                    if "port" in sanitized:
                         try:
-                            data["port"] = int(data["port"])
+                            port_val = int(sanitized["port"])
+                            if 1024 <= port_val <= 65535:
+                                sanitized["port"] = port_val
+                            else:
+                                sanitized["port"] = DEFAULT_CONFIG["port"]
                         except (ValueError, TypeError):
-                            data["port"] = DEFAULT_CONFIG["port"]
-                    config.update(data)
+                            sanitized["port"] = DEFAULT_CONFIG["port"]
+                    if "allow_lan" in sanitized:
+                        sanitized["allow_lan"] = bool(sanitized["allow_lan"])
+                    if "autohide_delay_seconds" in sanitized:
+                        try:
+                            delay_val = int(sanitized["autohide_delay_seconds"])
+                            sanitized["autohide_delay_seconds"] = max(0, min(60, delay_val))
+                        except (ValueError, TypeError):
+                            sanitized["autohide_delay_seconds"] = DEFAULT_CONFIG["autohide_delay_seconds"]
+                    config.update(sanitized)
                     return config
         except Exception as e:
             print(f"Error reading config: {e}")
     return DEFAULT_CONFIG.copy()
 
 def save_config(config):
-    try:
-        tmp_file = f"{CONFIG_FILE}.tmp"
-        with open(tmp_file, "w", encoding="utf-8") as f:
-            json.dump(config, f, indent=4, ensure_ascii=False)
-        os.replace(tmp_file, CONFIG_FILE)
-    except Exception as e:
-        print(f"Error saving config: {e}")
+    with _CONFIG_LOCK:
+        tmp_file = f"{CONFIG_FILE}.{os.getpid()}.{threading.get_ident()}.tmp"
+        try:
+            with open(tmp_file, "w", encoding="utf-8") as f:
+                json.dump(config, f, indent=4, ensure_ascii=False)
+            os.replace(tmp_file, CONFIG_FILE)
+        except Exception as e:
+            print(f"Error saving config: {e}")
+            try:
+                if os.path.exists(tmp_file):
+                    os.remove(tmp_file)
+            except Exception:
+                pass

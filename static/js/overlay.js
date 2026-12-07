@@ -22,34 +22,39 @@ let currentMedia = {
 
 let hideTimeout = null;
 let socket = null;
+let reconnectTimer = null;
+let reconnectDelayMs = 1000;
 let localPosition = 0;
 let lastSyncTimestamp = Date.now();
 const templateCache = {};
 
-// Parse Query Parameters
+// Parse Query Parameters (trust server-validated window.INITIAL_THEME over raw URL param)
 const urlParams = new URLSearchParams(window.location.search);
 const requestedThemeParam = urlParams.get('theme');
 const isGlobalTheme = (!requestedThemeParam || requestedThemeParam === 'active' || requestedThemeParam === 'global');
-const serverTheme = (typeof window !== 'undefined' && window.INITIAL_THEME) 
-    || (typeof document !== 'undefined' && document.getElementById('overlay-container')?.className.match(/theme-([^\s]+)/)?.[1]) 
+const serverTheme = (typeof window !== 'undefined' && window.INITIAL_THEME)
+    || (typeof document !== 'undefined' && document.getElementById('overlay-container')?.className.match(/theme-([^\s]+)/)?.[1])
     || 'glassmorphism';
-let currentTheme = (requestedThemeParam && requestedThemeParam !== 'active' && requestedThemeParam !== 'global') 
-    ? requestedThemeParam 
-    : serverTheme;
+let currentTheme = serverTheme;
 const autoHideEnabled = urlParams.get('autohide') === '1';
-const autoHideDelay = parseInt(urlParams.get('delay') || '4', 10) * 1000;
+const _parsedDelay = parseInt(urlParams.get('delay') || '3', 10);
+const autoHideDelay = (Number.isFinite(_parsedDelay) && _parsedDelay >= 0 ? _parsedDelay : 3) * 1000;
+const _parsedSpeed = parseInt(urlParams.get('speed') || '25', 10);
+const marqueeSpeedPx = (Number.isFinite(_parsedSpeed) && _parsedSpeed >= 10 && _parsedSpeed <= 150) ? _parsedSpeed : 25;
 const requestedMode = urlParams.get('mode') || (urlParams.get('w') === '1920' ? '1920x700' : 'auto');
 const requestedPos = urlParams.get('pos') || 'center';
 const customScale = parseFloat(urlParams.get('scale') || '0');
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Cache server-side pre-rendered template for the initial theme
+    // Reuse server-side pre-rendered template directly without redundant innerHTML re-parse
     const container = document.getElementById('overlay-container');
     if (container && container.querySelector('#widget-card')) {
         templateCache[currentTheme] = container.innerHTML;
+        cacheDOMElements();
+    } else {
+        applyTheme(currentTheme);
     }
 
-    applyTheme(currentTheme);
     applyPositionAndMode();
     connectWebSocket();
     startPlaybackTicker();
@@ -262,8 +267,17 @@ function getEstimatedPosition() {
     return Math.max(0, pos);
 }
 
-function updateUI(data) {
-    if (!data) return;
+function mergeIncomingMedia(data) {
+    if (!data) return currentMedia;
+    if (data.thumbnail_unchanged && currentMedia.thumbnail) {
+        return { ...data, thumbnail: currentMedia.thumbnail };
+    }
+    return data;
+}
+
+function updateUI(rawData) {
+    if (!rawData) return;
+    const data = mergeIncomingMedia(rawData);
 
     const serverPos = (typeof data.position === 'number' && !isNaN(data.position)) ? Math.max(0, data.position) : 0;
     const songChanged = (data.title !== currentMedia.title || data.artist !== currentMedia.artist);
@@ -286,11 +300,10 @@ function updateUI(data) {
 
     currentMedia = data;
 
-    // If using Global Active Overlay, cleanly reload if active_theme changed
+    // If using Global Active Overlay, seamlessly swap theme without full page reload
     if (isGlobalTheme && data.active_theme && data.active_theme !== currentTheme) {
-        console.log(`[OBS Overlay] Active theme changed from ${currentTheme} to ${data.active_theme}. Reloading overlay...`);
-        currentTheme = data.active_theme;
-        window.location.reload();
+        console.log(`[OBS Overlay] Active theme changed from ${currentTheme} to ${data.active_theme}.`);
+        applyTheme(data.active_theme);
         return;
     }
 
@@ -458,8 +471,8 @@ function adjustMarquee(textEl, wrapperEl, titleText) {
         const firstBlock = textEl.querySelector('.marquee-block');
         const blockWidth = firstBlock ? firstBlock.offsetWidth : (unitWidth * repeatCount);
 
-        // Leisurely speed: ~25 pixels per second (slower, clear readability)
-        const speed = 25;
+        // Leisurely speed: ~25 pixels per second by default (configurable via ?speed=)
+        const speed = marqueeSpeedPx;
         const duration = Math.max(18, Math.round(blockWidth / speed));
         textEl.style.animationDuration = `${duration}s`;
 
@@ -468,24 +481,40 @@ function adjustMarquee(textEl, wrapperEl, titleText) {
     }
 }
 
+function scheduleReconnect() {
+    if (reconnectTimer !== null) return;
+    const delay = reconnectDelayMs;
+    reconnectDelayMs = Math.min(5000, Math.round(reconnectDelayMs * 1.5));
+    reconnectTimer = setTimeout(() => {
+        reconnectTimer = null;
+        connectWebSocket();
+    }, delay);
+}
+
 function connectWebSocket() {
     const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
     const wsUrl = `${protocol}//${window.location.host}/ws`;
 
+    if (socket && (socket.readyState === WebSocket.OPEN || socket.readyState === WebSocket.CONNECTING)) {
+        return;
+    }
+
     socket = new WebSocket(wsUrl);
 
     socket.onopen = () => {
+        reconnectDelayMs = 1000;
         console.log('[OBS Overlay] WebSocket connected');
     };
 
     socket.onmessage = (event) => {
         try {
-            const data = JSON.parse(event.data);
+            const rawData = JSON.parse(event.data);
+            const data = mergeIncomingMedia(rawData);
             if (isGlobalTheme && (data.reload || (data.active_theme && data.active_theme !== currentTheme))) {
                 const targetTheme = data.active_theme || currentTheme;
+                currentMedia = data;
                 console.log(`[OBS Overlay] Global theme switch to: ${targetTheme}`);
                 applyTheme(targetTheme);
-                updateUI(data);
                 return;
             }
             updateUI(data);
@@ -495,10 +524,12 @@ function connectWebSocket() {
     };
 
     socket.onclose = () => {
-        setTimeout(connectWebSocket, 2000);
+        scheduleReconnect();
     };
 
     socket.onerror = () => {
-        socket.close();
+        try {
+            socket.close();
+        } catch (e) {}
     };
 }

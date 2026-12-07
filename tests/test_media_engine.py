@@ -102,5 +102,15 @@ class TestMediaEngine(unittest.TestCase):
         self.assertEqual(engine.active_theme, "keiya")
         self.assertEqual(engine.current_data["active_theme"], "keiya")
 
+    def test_hyphenated_titles_and_artists_not_mis_split(self):
+        """Hyphenated words like 'Anti-Hero' or 'Jay-Z - Empire State of Mind' must parse cleanly."""
+        t1, a1 = parse_song_and_artist("Anti-Hero", "")
+        self.assertEqual(t1, "Anti-Hero")
+        self.assertEqual(a1, "")
+
+        t2, a2 = parse_song_and_artist("Jay-Z - Empire State of Mind", "Jay-Z")
+        self.assertEqual(t2, "Empire State of Mind")
+        self.assertEqual(a2, "Jay-Z")
+
 if __name__ == "__main__":
     unittest.main()

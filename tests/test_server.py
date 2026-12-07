@@ -106,5 +106,25 @@ class TestMediaServer(AioHTTPTestCase):
             self.assertEqual(msg2["title"], "New Broadcast Song")
             self.assertEqual(msg2["artist"], "Broadcast Artist")
 
+    @unittest_run_loop
+    async def test_api_themes_and_default_host(self):
+        """GET /api/themes should return all 135 themes and server should default to 127.0.0.1."""
+        self.assertEqual(self.media_server.host, "127.0.0.1")
+        resp = await self.client.get("/api/themes")
+        self.assertEqual(resp.status, 200)
+        data = await resp.json()
+        self.assertEqual(len(data["themes"]), 135)
+        self.assertEqual(set(data["themes"]), set(ALLOWED_THEMES))
+
+    @unittest_run_loop
+    async def test_glassmorphism_template_is_not_vinyl(self):
+        """Default glassmorphism theme should render clean card markup, not vinyl turntable markup."""
+        resp = await self.client.get("/overlay?theme=glassmorphism")
+        self.assertEqual(resp.status, 200)
+        text = await resp.text()
+        self.assertIn('theme-glassmorphism', text)
+        self.assertNotIn('vinyl-wrapper', text)
+        self.assertIn('sound-bars', text)
+
 if __name__ == "__main__":
     unittest.main()

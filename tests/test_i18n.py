@@ -95,5 +95,16 @@ class TestI18n(unittest.TestCase):
         self.assertEqual(name, "unknown_theme_123")
         self.assertEqual(desc, "")
 
+    def test_all_app_gui_keys_exist_in_all_languages(self):
+        """Every self._t('key', ...) key referenced in app_gui.py must exist in all 14 languages."""
+        import os
+        gui_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app_gui.py")
+        with open(gui_path, "r", encoding="utf-8") as f:
+            gui_src = f.read()
+        used_keys = set(re.findall(r'self\._t\(\s*["\']([^"\']+)["\']', gui_src))
+        for lang in self.EXPECTED_LANGUAGES:
+            missing = used_keys - set(TRANSLATIONS[lang].keys())
+            self.assertEqual(missing, set(), f"Language '{lang}' missing app_gui.py keys: {missing}")
+
 if __name__ == "__main__":
     unittest.main()

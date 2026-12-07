@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OBS Music Overlay - Manager & Template Gallery</title>
-    <link rel="stylesheet" href="/static/css/themes.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -426,37 +425,86 @@
             grid.appendChild(card);
         });
 
-        function copyUrl(url, btn) {
-            navigator.clipboard.writeText(url).then(() => {
-                const oldText = btn.innerHTML;
-                btn.classList.add('copied');
-                btn.innerHTML = '&#10003; Copied!';
-                setTimeout(() => {
-                    btn.classList.remove('copied');
-                    btn.innerHTML = oldText;
-                }, 2000);
-            });
+        function markCopied(btn) {
+            const oldText = btn.innerHTML;
+            btn.classList.add('copied');
+            btn.innerHTML = '&#10003; Copied!';
+            setTimeout(() => {
+                btn.classList.remove('copied');
+                btn.innerHTML = oldText;
+            }, 2000);
         }
 
-        // Live status websocket
-        const wsProtocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-        const socket = new WebSocket(`${wsProtocol}//${window.location.host}/ws`);
+        function copyUrl(url, btn) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(() => markCopied(btn)).catch(() => fallbackCopy(url, btn));
+            } else {
+                fallbackCopy(url, btn);
+            }
+        }
 
-        socket.onmessage = (event) => {
+        function fallbackCopy(url, btn) {
+            const ta = document.createElement('textarea');
+            ta.value = url;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
             try {
-                const data = JSON.parse(event.data);
-                if (data.has_media) {
-                    document.getElementById('dash-title').textContent = data.title || "Unknown Title";
-                    document.getElementById('dash-artist').textContent = data.artist || (data.app || "");
-                    document.getElementById('dash-status-text').textContent = data.status || "Playing";
-                    if (data.thumbnail) {
-                        document.getElementById('dash-cover').src = data.thumbnail;
+                document.execCommand('copy');
+                markCopied(btn);
+            } catch (e) {}
+            document.body.removeChild(ta);
+        }
+
+        const DEFAULT_DASH_COVER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='%236366f1' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'/></svg>";
+        let dashSocket = null;
+        let dashReconnectTimer = null;
+        let dashReconnectDelay = 1000;
+
+        function connectDashWebSocket() {
+            const wsProtocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+            dashSocket = new WebSocket(`${wsProtocol}//${window.location.host}/ws`);
+
+            dashSocket.onopen = () => {
+                dashReconnectDelay = 1000;
+            };
+
+            dashSocket.onmessage = (event) => {
+                try {
+                    const data = JSON.parse(event.data);
+                    if (data.has_media) {
+                        document.getElementById('dash-title').textContent = data.title || "Unknown Title";
+                        document.getElementById('dash-artist').textContent = data.artist || (data.app || "");
+                        document.getElementById('dash-status-text').textContent = data.status || "Playing";
+                        if (!data.thumbnail_unchanged) {
+                            document.getElementById('dash-cover').src = data.thumbnail || DEFAULT_DASH_COVER;
+                        }
                     } else {
-                        document.getElementById('dash-cover').src = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='%236366f1' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'/></svg>";
+                        document.getElementById('dash-title').textContent = "Waiting for Media...";
+                        document.getElementById('dash-artist').textContent = "Play a song or video in your browser/player";
+                        document.getElementById('dash-status-text').textContent = data.status || "Ready";
+                        document.getElementById('dash-cover').src = DEFAULT_DASH_COVER;
                     }
-                }
-            } catch(e) {}
-        };
+                } catch(e) {}
+            };
+
+            dashSocket.onclose = () => {
+                if (dashReconnectTimer !== null) return;
+                const delay = dashReconnectDelay;
+                dashReconnectDelay = Math.min(5000, Math.round(dashReconnectDelay * 1.5));
+                dashReconnectTimer = setTimeout(() => {
+                    dashReconnectTimer = null;
+                    connectDashWebSocket();
+                }, delay);
+            };
+
+            dashSocket.onerror = () => {
+                try { dashSocket.close(); } catch(e) {}
+            };
+        }
+
+        connectDashWebSocket();
     </script>
 </body>
 </html>

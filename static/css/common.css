@@ -1,9 +1,8 @@
 /* ==========================================================================
-   YouTube & Real-Time Music Display - OBS Overlay Styles V4
+   YouTube & Real-Time Music Display - OBS Overlay Styles V5
    Standard Normal Fonts for Chinese & Japanese, All White Titles,
-   Auto-scaling Canvas, Cute Kawaii & Lo-Fi Cozy themes
+   Auto-scaling Canvas, Zero render-blocking external @import
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Space+Mono:wght@400;700&family=VT323&display=swap');
 
 :root {
   --primary-accent: #6366f1;

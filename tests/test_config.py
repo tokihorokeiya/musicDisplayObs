@@ -102,5 +102,51 @@ class TestConfig(unittest.TestCase):
             if os.path.exists(temp_dir):
                 os.rmdir(temp_dir)
 
+    def test_load_config_invalid_port_range_clamped(self):
+        """Out-of-range port values in config.json should fall back to default port."""
+        for bad_port in (80, -1, 70000, "not-a-port"):
+            with tempfile.NamedTemporaryFile("w", delete=False, suffix=".json", encoding="utf-8") as f:
+                json.dump({"port": bad_port}, f)
+                temp_path = f.name
+            try:
+                with patch("config.CONFIG_FILE", temp_path):
+                    cfg = config.load_config()
+                    self.assertEqual(cfg["port"], config.DEFAULT_CONFIG["port"])
+                    self.assertFalse(cfg["allow_lan"])
+            finally:
+                if os.path.exists(temp_path):
+                    os.remove(temp_path)
+
+    def test_concurrent_save_config_thread_safe(self):
+        """Concurrent save_config calls from multiple threads must not raise or corrupt JSON."""
+        import threading
+        temp_dir = tempfile.mkdtemp()
+        temp_path = os.path.join(temp_dir, "concurrent_config.json")
+        errors = []
+        try:
+            with patch("config.CONFIG_FILE", temp_path):
+                def _worker(idx):
+                    try:
+                        for i in range(10):
+                            c = config.DEFAULT_CONFIG.copy()
+                            c["port"] = 12000 + idx * 10 + i
+                            config.save_config(c)
+                    except Exception as e:
+                        errors.append(e)
+
+                threads = [threading.Thread(target=_worker, args=(t,)) for t in range(4)]
+                for t in threads:
+                    t.start()
+                for t in threads:
+                    t.join()
+                self.assertEqual(errors, [])
+                loaded = config.load_config()
+                self.assertTrue(12000 <= loaded["port"] <= 12040)
+        finally:
+            if os.path.exists(temp_path):
+                os.remove(temp_path)
+            if os.path.exists(temp_dir):
+                os.rmdir(temp_dir)
+
 if __name__ == "__main__":
     unittest.main()

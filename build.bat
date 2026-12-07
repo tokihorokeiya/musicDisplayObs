@@ -5,15 +5,7 @@ echo Building Real-Time Music Display Executable (.exe)
 echo ===================================================
 echo.
 
-pyinstaller --noconfirm --onedir --windowed ^
-    --add-data "templates;templates" ^
-    --add-data "static;static" ^
-    --add-data "songIcon.jpg;." ^
-    --add-data "config.json;." ^
-    --collect-all "customtkinter" ^
-    --collect-all "winsdk" ^
-    --name "OBSMusicDisplay" ^
-    main.py
+pyinstaller --noconfirm OBSMusicDisplay.spec
 
 echo.
 if %ERRORLEVEL% EQU 0 (

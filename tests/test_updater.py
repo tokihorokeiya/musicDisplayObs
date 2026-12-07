@@ -9,7 +9,9 @@ from updater import (
     is_newer_version,
     is_frozen,
     is_git_repo,
-    extract_and_validate_zip
+    extract_and_validate_zip,
+    validate_download_url,
+    build_frozen_update_script,
 )
 
 class TestUpdater(unittest.TestCase):
@@ -100,6 +102,28 @@ class TestUpdater(unittest.TestCase):
         finally:
             import shutil
             shutil.rmtree(temp_dir, ignore_errors=True)
+
+    def test_prerelease_version_ordering(self):
+        """Stable release must sort newer than pre-release of the same core version."""
+        self.assertFalse(is_newer_version("v1.5.0-beta.1", "v1.5.0"))
+        self.assertTrue(is_newer_version("v1.5.0", "v1.5.0-beta.1"))
+        self.assertTrue(is_newer_version("v1.5.0-beta.2", "v1.5.0-beta.1"))
+
+    def test_validate_download_url_security(self):
+        """Only HTTPS GitHub release URLs should be accepted."""
+        self.assertTrue(validate_download_url("https://github.com/tokihorokeiya/musicDisplayObs/releases/download/v1.5.0/app.zip"))
+        self.assertTrue(validate_download_url("https://objects.githubusercontent.com/some/asset.zip"))
+        with self.assertRaises(ValueError):
+            validate_download_url("http://github.com/insecure.zip")
+        with self.assertRaises(ValueError):
+            validate_download_url("https://evil.example.com/payload.zip")
+
+    def test_frozen_update_script_utf8_and_error_check(self):
+        """Generated batch updater must set UTF-8 codepage, avoid delayed expansion, and check robocopy errors."""
+        script = build_frozen_update_script(r"C:\Temp\使用者\obs_extract", r"C:\Apps\OBS!Music", 12345)
+        self.assertIn("chcp 65001 >nul", script)
+        self.assertNotIn("enabledelayedexpansion", script.lower())
+        self.assertIn("if errorlevel 8", script)
 
 if __name__ == "__main__":
     unittest.main()
