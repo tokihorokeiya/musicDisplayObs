@@ -1,0 +1,63 @@
+<div class="widget-card" id="widget-card">
+    <svg class="lg-cloud-svg" viewBox="0 0 920 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Pure transparent glass fill with subtle frosted sheen -->
+    <linearGradient id="lgCloudFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)"/>
+      <stop offset="45%" stop-color="rgba(255,255,255,0.06)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.18)"/>
+    </linearGradient>
+    <!-- Specular bright rim stroke -->
+    <linearGradient id="lgRimStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.96)"/>
+      <stop offset="35%" stop-color="rgba(255,255,255,0.45)"/>
+      <stop offset="68%" stop-color="rgba(255,255,255,0.92)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.6)"/>
+    </linearGradient>
+    <!-- Milky translucent crescent moon -->
+    <linearGradient id="lgMoon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.88)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.34)"/>
+    </linearGradient>
+    <filter id="lgSoftGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="6.5"/>
+    </filter>
+  </defs>
+
+  <!-- Translucent Crescent Moon peeking from upper-right cloud hump -->
+  <path d="M792 14 C750 24, 730 64, 748 100 C766 136, 814 148, 846 124 C818 130, 792 108, 788 80 C784 54, 792 32, 808 18 C802 15, 797 13, 792 14 Z" fill="url(#lgMoon)" stroke="rgba(255,255,255,0.82)" stroke-width="1.5"/>
+
+  <!-- Plump Transparent Liquid-Glass Cloud Silhouette -->
+  <path d="M110 236 L786 236 C856 236, 898 190, 890 134 C884 94, 848 68, 804 68 C782 28, 724 14, 672 34 C630 8, 540 6, 488 38 C430 14, 342 20, 298 62 C254 44, 194 56, 168 96 C100 94, 48 134, 48 178 C48 214, 74 236, 110 236 Z"
+        fill="url(#lgCloudFill)" stroke="url(#lgRimStroke)" stroke-width="3"/>
+
+  <!-- Soft Blurred Liquid-Glass Inner Bevel Glow -->
+  <path d="M114 226 L782 226 C846 226, 884 186, 878 136 C872 100, 840 76, 798 76 C778 38, 724 25, 674 44 C634 18, 544 16, 492 48 C436 24, 348 30, 304 70 C262 54, 202 64, 176 104 C112 102, 60 138, 60 178 C60 206, 82 226, 114 226 Z"
+        fill="none" stroke="rgba(255,255,255,0.52)" stroke-width="10" filter="url(#lgSoftGlow)"/>
+
+  <!-- Delicate White Dot-Matrix & Stardust Speckles inside Glass -->
+  <g fill="rgba(255,255,255,0.72)">
+    <circle cx="96" cy="208" r="2.4"/><circle cx="114" cy="216" r="1.6"/><circle cx="130" cy="202" r="1.4"/>
+    <circle cx="816" cy="182" r="2.6"/><circle cx="832" cy="182" r="2.6"/><circle cx="848" cy="182" r="2.6"/>
+    <circle cx="816" cy="198" r="2.6"/><circle cx="832" cy="198" r="2.6"/><circle cx="848" cy="198" r="2.6"/>
+    <circle cx="816" cy="214" r="2.6"/><circle cx="832" cy="214" r="2.6"/><circle cx="848" cy="214" r="2.6"/>
+  </g>
+</svg>
+    <div class="lg-cloud-content">
+        <div class="cover-wrapper">
+            <div class="cover-placeholder">♪</div>
+            <img class="cover-art" id="cover-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style="opacity: 0;" alt="">
+        </div>
+        <div class="info-box">
+            <div class="top-row">
+                <div class="marquee-wrapper" id="title-wrapper"><div class="marquee-content track-title" id="track-title">Waiting for music...</div></div>
+                <div class="sound-bars"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="artist-name" id="artist-name">No active playback</div>
+            <div class="progress-section">
+                <div class="progress-bar-container"><div class="progress-bar-fill" id="progress-fill"></div></div>
+                <div class="time-display" id="time-display">00:00 / 00:00</div>
+            </div>
+        </div>
+    </div>
+</div>

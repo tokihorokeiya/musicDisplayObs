@@ -1,0 +1,78 @@
+/* ==========================================================================
+   THEME: CNY_FIRECRACKER_FESTIVE
+   ========================================================================== */
+.theme-cny_firecracker_festive .cover-wrapper {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cny_firecracker_festive .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  border: 3px solid #fbbf24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cny_firecracker_festive .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 3px solid #fbbf24;
+  box-shadow: 0 0 18px rgba(251,191,36,0.36);
+  background: #18181b;
+}
+.theme-cny_firecracker_festive .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cny_firecracker_festive .widget-card {
+  width: 898px; height: 222px; background: transparent; position: relative;
+  display: flex; align-items: center; justify-content: center; overflow: visible;
+}
+.theme-cny_firecracker_festive .cny-fw-card {
+  width: 842px; height: 190px; border-radius: 24px; position: relative; overflow: hidden;
+  display: flex; align-items: center; gap: 24px; padding: 22px 86px 22px 28px;
+  background:
+    radial-gradient(circle at 82% 24%, rgba(251,191,36,0.22), transparent 44%),
+    radial-gradient(circle at 22% 84%, rgba(239,68,68,0.26), transparent 45%),
+    linear-gradient(135deg, #1b0a17 0%, #310d20 55%, #160814 100%);
+  border: 2.5px solid rgba(251,191,36,0.75);
+  box-shadow: 0 14px 32px rgba(0,0,0,0.52);
+}
+.theme-cny_firecracker_festive .cny-fw-bg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.theme-cny_firecracker_festive .cny-fc-svg {
+  position: absolute; right: 8px; top: 8px; width: 74px; height: 208px; pointer-events: none; z-index: 3;
+  filter: drop-shadow(0 6px 10px rgba(0,0,0,0.5));
+}
+.theme-cny_firecracker_festive .cover-placeholder { background: #3b0a18; color: #fbbf24; }
+.theme-cny_firecracker_festive .theme-badge {
+  font-size: 12px; font-weight: 800; letter-spacing: 0.16em; color: #fbbf24;
+}
+.theme-cny_firecracker_festive .track-title { font-size: 27px; font-weight: 800; color: #ffffff !important; margin-top: 3px; }
+.theme-cny_firecracker_festive .artist-name { font-size: 16px; font-weight: 600; color: #fda4af; margin-top: 2px; }
+.theme-cny_firecracker_festive .progress-bar-container {
+  background: rgba(255,255,255,0.14); height: 8px; border-radius: 99px;
+}
+.theme-cny_firecracker_festive .progress-bar-fill {
+  display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #ef4444, #f59e0b, #fef08a);
+  box-shadow: 0 0 10px rgba(251,191,36,0.8);
+}
+.theme-cny_firecracker_festive .time-display { color: #fde68a; font-weight: 700; }
+.theme-cny_firecracker_festive .sound-bars span { background: linear-gradient(180deg, #fef08a, #ef4444); box-shadow: 0 0 8px rgba(251,191,36,0.75); }

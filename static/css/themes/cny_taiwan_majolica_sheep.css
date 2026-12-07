@@ -1,0 +1,80 @@
+/* ==========================================================================
+   THEME: CNY_TAIWAN_MAJOLICA_SHEEP
+   ========================================================================== */
+.theme-cny_taiwan_majolica_sheep .cover-wrapper {
+  position: relative;
+  width: 116px;
+  height: 116px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cny_taiwan_majolica_sheep .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  border: 2.5px solid #fdf8ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cny_taiwan_majolica_sheep .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2.5px solid #fdf8ef;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-cny_taiwan_majolica_sheep .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cny_taiwan_majolica_sheep .widget-card {
+  width: 868px; height: 202px; border-radius: 22px; position: relative; overflow: hidden;
+  padding: 22px 42px 22px 32px;
+  background: linear-gradient(135deg, #fdf8ef 0%, #f6ebd8 100%);
+  border: 7px solid #0f5257;
+  box-shadow: inset 0 0 0 3px #d97706, inset 0 0 0 7px #fdf8ef, inset 0 0 0 9px rgba(185,28,28,0.45), 0 14px 28px rgba(0,0,0,0.34);
+}
+.theme-cny_taiwan_majolica_sheep .majolica-bg-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.theme-cny_taiwan_majolica_sheep .majolica-row { position: relative; z-index: 2; width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-cny_taiwan_majolica_sheep .majolica-cover-ring {
+  width: 126px; height: 126px; border-radius: 18px; padding: 5px; flex-shrink: 0;
+  background: linear-gradient(135deg, #0f766e, #d97706, #b91c1c);
+  box-shadow: 0 6px 16px rgba(15,82,87,0.28); display: flex; align-items: center; justify-content: center;
+}
+.theme-cny_taiwan_majolica_sheep .majolica-crest {
+  width: 96px; height: 96px; border-radius: 50%; flex-shrink: 0; margin-right: 14px;
+  background: radial-gradient(circle at 35% 30%, #b91c1c, #7f1d1d);
+  border: 3px solid #d97706;
+  box-shadow: 0 0 0 3.5px #fdf8ef, 0 0 0 5.5px #0f766e;
+  display: flex; align-items: center; justify-content: center;
+}
+.theme-cny_taiwan_majolica_sheep .cover-placeholder { background: #f6ebd8; color: #0f5257; }
+.theme-cny_taiwan_majolica_sheep .theme-badge {
+  display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 7px;
+  background: #0f5257; color: #fef3c7; font-size: 12px; font-weight: 800; letter-spacing: 0.12em;
+}
+.theme-cny_taiwan_majolica_sheep .track-title { font-size: 26px; font-weight: 800; color: #13383b !important; text-shadow: none; margin-top: 3px; }
+.theme-cny_taiwan_majolica_sheep .artist-name { font-size: 16px; font-weight: 600; color: #9a3412; margin-top: 2px; }
+.theme-cny_taiwan_majolica_sheep .progress-bar-container {
+  background: #e5d7be; height: 8px; border-radius: 99px;
+}
+.theme-cny_taiwan_majolica_sheep .progress-bar-fill {
+  display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #0f766e, #d97706, #c81e1e);
+}
+.theme-cny_taiwan_majolica_sheep .time-display { color: #0f5257; font-weight: 700; }
+.theme-cny_taiwan_majolica_sheep .sound-bars span { background: #0f766e; }

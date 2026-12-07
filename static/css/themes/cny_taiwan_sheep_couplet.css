@@ -1,0 +1,85 @@
+/* ==========================================================================
+   THEME: CNY_TAIWAN_SHEEP_COUPLET
+   ========================================================================== */
+.theme-cny_taiwan_sheep_couplet .cover-wrapper {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cny_taiwan_sheep_couplet .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid #fde047;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cny_taiwan_sheep_couplet .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #fde047;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.38);
+  background: #18181b;
+}
+.theme-cny_taiwan_sheep_couplet .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cny_taiwan_sheep_couplet .widget-card {
+  width: 912px; height: 236px; background: transparent; position: relative;
+  display: flex; align-items: center; justify-content: center; overflow: visible;
+}
+.theme-cny_taiwan_sheep_couplet .tw-couplet-card {
+  width: 848px; height: 194px; border-radius: 24px; position: relative;
+  display: flex; align-items: center; gap: 24px; padding: 22px 130px 22px 30px;
+  background-color: #b51520;
+  background-image:
+    radial-gradient(circle at 14% 24%, rgba(253,224,71,0.36) 0 1.8px, transparent 2.4px),
+    radial-gradient(circle at 38% 76%, rgba(253,224,71,0.30) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 62% 18%, rgba(254,240,138,0.34) 0 1.6px, transparent 2.2px),
+    radial-gradient(circle at 82% 84%, rgba(253,224,71,0.32) 0 1.8px, transparent 2.4px),
+    linear-gradient(135deg, #c61a26 0%, #99111b 55%, #7a0c14 100%);
+  border: 3px solid #fde047;
+  box-shadow: inset 0 0 0 6px rgba(254,240,138,0.18), 0 14px 32px rgba(0,0,0,0.46);
+}
+.theme-cny_taiwan_sheep_couplet .tw-couplet-svg {
+  position: absolute; left: -18px; top: -18px; width: 68px; height: 68px; pointer-events: none; z-index: 4;
+  filter: drop-shadow(0 5px 8px rgba(0,0,0,0.38));
+}
+.theme-cny_taiwan_sheep_couplet .tw-sheep-svg {
+  position: absolute; right: 16px; bottom: 20px; width: 132px; height: 132px; pointer-events: none; z-index: 4;
+  filter: drop-shadow(0 6px 10px rgba(0,0,0,0.36));
+}
+.theme-cny_taiwan_sheep_couplet .cover-placeholder { background: #7f1d1d; color: #fde047; }
+.theme-cny_taiwan_sheep_couplet .theme-badge {
+  display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 99px;
+  background: rgba(254,240,138,0.18); border: 1px solid rgba(253,224,71,0.55);
+  font-size: 12px; font-weight: 800; letter-spacing: 0.12em; color: #fef08a;
+}
+.theme-cny_taiwan_sheep_couplet .track-title { font-size: 27px; font-weight: 800; color: #ffffff !important; text-shadow: 0 2px 10px rgba(0,0,0,0.42); margin-top: 4px; }
+.theme-cny_taiwan_sheep_couplet .artist-name { font-size: 16px; font-weight: 600; color: #fde68a; margin-top: 2px; }
+.theme-cny_taiwan_sheep_couplet .progress-bar-container {
+  background: rgba(69,10,10,0.55); border: 1px solid rgba(253,224,71,0.48); height: 8.5px; border-radius: 99px;
+}
+.theme-cny_taiwan_sheep_couplet .progress-bar-fill {
+  display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #f97316, #facc15, #fef9c3);
+}
+.theme-cny_taiwan_sheep_couplet .time-display { color: #fef08a; font-weight: 700; }
+.theme-cny_taiwan_sheep_couplet .sound-bars span { background: #fde047; box-shadow: 0 0 8px rgba(253,224,71,0.65); }

@@ -1,0 +1,59 @@
+/* ==========================================================================
+   THEME: POM_CHROME_FUR
+   ========================================================================== */
+.theme-pom_chrome_fur .cover-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-pom_chrome_fur .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  border: 2.5px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-pom_chrome_fur .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 2.5px solid #e2e8f0;
+  box-shadow: 0 0 18px rgba(186,230,253,0.28);
+  background: #18181b;
+}
+.theme-pom_chrome_fur .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-pom_chrome_fur .widget-card {
+  width: 900px; height: 196px;
+  background: linear-gradient(135deg, #181b22 0%, #242a36 58%, #2b2430 100%);
+  border: 2.5px solid #cbd5e1; outline: 1.5px solid rgba(249,168,212,0.5); outline-offset: -9px;
+  border-radius: 24px; padding: 20px 26px; box-shadow: 0 16px 36px rgba(0,0,0,0.5);
+}
+.theme-pom_chrome_fur .pom-main { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-pom_chrome_fur .cover-placeholder { background: #262b36; color: #bae6fd; }
+.theme-pom_chrome_fur .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.18em; color: #bae6fd; }
+.theme-pom_chrome_fur .track-title { font-size: 26px; color: #ffffff !important; }
+.theme-pom_chrome_fur .artist-name { font-size: 15px; color: #cbd5e1; }
+.theme-pom_chrome_fur .progress-bar-container { background: rgba(255,255,255,0.16); height: 7px; border-radius: 99px; }
+.theme-pom_chrome_fur .progress-bar-fill { background: linear-gradient(90deg, #f9a8d4, #bae6fd, #ffffff); border-radius: 99px; }
+.theme-pom_chrome_fur .time-display { color: #e2e8f0; }
+.theme-pom_chrome_fur .sound-bars span { background: #f9a8d4; }
+.theme-pom_chrome_fur .pom-prop { width: 128px; height: 122px; flex-shrink: 0; margin-right: -6px; }

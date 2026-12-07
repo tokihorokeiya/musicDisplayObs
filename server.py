@@ -38,7 +38,16 @@ ALLOWED_THEMES = {
     "pw_astro_split", "pw_kimono", "pw_lunar_bar",
     "arcade_pop_graph", "arcade_pop_houndstooth", "arcade_pop_cloud",
     "witch_astrolabe", "witch_moonbird", "witch_observatory",
-    "royal_tartan_sash", "royal_ivory_parlor", "royal_velvet_beret"
+    "royal_tartan_sash", "royal_ivory_parlor", "royal_velvet_beret",
+    "xmas_holly_velvet", "xmas_snowglobe", "xmas_gingerbread",
+    "xmas_nordic_knit", "xmas_silent_night", "xmas_pixel_santa",
+    "pom_fluffy_trio", "pom_y2k_denim", "pom_split_monochrome",
+    "pom_pastel_pill", "pom_chrome_fur",
+    "liquid_glass_cloud", "liquid_glass_bubble", "liquid_glass_dewdrop",
+    "bubble_soap_iridescent", "bubble_aqua_cluster", "bubble_glass_thought",
+    "bubble_soda_fizz", "bubble_pastel_boba",
+    "cny_lantern_crimson", "cny_cloud_porcelain", "cny_firecracker_festive",
+    "cny_taiwan_sheep_couplet", "cny_pingxi_skylantern", "cny_taiwan_majolica_sheep"
 }
 
 class MediaServer:

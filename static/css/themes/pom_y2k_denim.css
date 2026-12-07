@@ -1,0 +1,66 @@
+/* ==========================================================================
+   THEME: POM_Y2K_DENIM
+   ========================================================================== */
+.theme-pom_y2k_denim .cover-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-pom_y2k_denim .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  border: 3px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-pom_y2k_denim .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 6px 14px rgba(30,58,95,0.22);
+  background: #18181b;
+}
+.theme-pom_y2k_denim .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-pom_y2k_denim .widget-card {
+  width: 900px; height: 200px;
+  background-color: #b7d7ea;
+  background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.16) 0 1px, transparent 1px 4px), linear-gradient(180deg, #cce5f4 0%, #a2c9e0 100%);
+  border: 3.5px solid #ffffff; outline: 2px dashed rgba(255,255,255,0.88); outline-offset: -10px;
+  border-radius: 26px; padding: 18px 26px 34px; position: relative; overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15,23,42,0.28);
+}
+.theme-pom_y2k_denim .grommet-belt {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 22px; background: #ffffff;
+  border-top: 2px solid #94a3b8; display: flex; align-items: center; justify-content: space-around; padding: 0 36px; z-index: 3;
+}
+.theme-pom_y2k_denim .grommet-belt span { width: 9px; height: 9px; border-radius: 50%; background: #334155; border: 2px solid #cbd5e1; }
+.theme-pom_y2k_denim .pom-main { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-pom_y2k_denim .cover-placeholder { background: #e0f2fe; color: #1e293b; }
+.theme-pom_y2k_denim .theme-badge { background: #1e222b; color: #ffffff; font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; padding: 3px 11px; border-radius: 99px; }
+.theme-pom_y2k_denim .track-title { font-size: 26px; font-weight: 800; color: #14253b !important; text-shadow: none; }
+.theme-pom_y2k_denim .artist-name { font-size: 15px; color: #335675; }
+.theme-pom_y2k_denim .progress-bar-container { background: rgba(255,255,255,0.78); height: 7px; border-radius: 99px; }
+.theme-pom_y2k_denim .progress-bar-fill { background: linear-gradient(90deg, #1e222b, #f472b6); border-radius: 99px; }
+.theme-pom_y2k_denim .time-display { color: #14253b; font-weight: 700; }
+.theme-pom_y2k_denim .sound-bars span { background: #1e293b; }
+.theme-pom_y2k_denim .pom-prop { width: 126px; height: 122px; flex-shrink: 0; margin-right: -6px; }

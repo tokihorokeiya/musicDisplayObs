@@ -1,0 +1,47 @@
+<div class="widget-card" id="widget-card">
+    <svg class="tb-cloud-svg" viewBox="0 0 920 264" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="tbGlassGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="6.5"/>
+    </filter>
+    <clipPath id="tbGlassClip">
+      <path d="M170 202 C104 202 78 164 84 126 C90 88 128 70 166 78 C188 36 250 28 294 54 C336 22 424 20 472 52 C524 22 608 26 652 60 C702 34 774 48 796 90 C844 96 866 138 846 176 C830 204 788 212 744 204 C702 226 630 226 586 206 C534 228 456 228 406 206 C352 228 274 226 230 204 C206 212 186 206 170 202 Z"/>
+    </clipPath>
+    <linearGradient id="tbGlassFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.20)"/>
+      <stop offset="52%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.16)"/>
+    </linearGradient>
+    <linearGradient id="tbRimGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.96)"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.65)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.92)"/>
+    </linearGradient>
+  </defs>
+  <path d="M170 202 C104 202 78 164 84 126 C90 88 128 70 166 78 C188 36 250 28 294 54 C336 22 424 20 472 52 C524 22 608 26 652 60 C702 34 774 48 796 90 C844 96 866 138 846 176 C830 204 788 212 744 204 C702 226 630 226 586 206 C534 228 456 228 406 206 C352 228 274 226 230 204 C206 212 186 206 170 202 Z"
+        fill="url(#tbGlassFill)" stroke="url(#tbRimGrad)" stroke-width="2.8"/>
+  <path d="M170 202 C104 202 78 164 84 126 C90 88 128 70 166 78 C188 36 250 28 294 54 C336 22 424 20 472 52 C524 22 608 26 652 60 C702 34 774 48 796 90 C844 96 866 138 846 176 C830 204 788 212 744 204 C702 226 630 226 586 206 C534 228 456 228 406 206 C352 228 274 226 230 204 C206 212 186 206 170 202 Z"
+        fill="none" stroke="rgba(255,255,255,0.56)" stroke-width="14" filter="url(#tbGlassGlow)" clip-path="url(#tbGlassClip)"/>
+  <!-- Detached thought-bubble glass dots -->
+  <circle cx="80" cy="214" r="19" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.9)" stroke-width="2.4"/>
+  <path d="M70 206 A11 11 0 0 1 83 200" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="44" cy="242" r="11.5" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.88)" stroke-width="2"/>
+</svg>
+    <div class="tb-content">
+        <div class="cover-wrapper">
+            <div class="cover-placeholder">♪</div>
+            <img class="cover-art" id="cover-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style="opacity: 0;" alt="">
+        </div>
+        <div class="info-box">
+            <div class="top-row">
+                <div class="marquee-wrapper" id="title-wrapper"><div class="marquee-content track-title" id="track-title">Waiting for music...</div></div>
+                <div class="sound-bars"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="artist-name" id="artist-name">No active playback</div>
+            <div class="progress-section">
+                <div class="progress-bar-container"><div class="progress-bar-fill" id="progress-fill"></div></div>
+                <div class="time-display" id="time-display">00:00 / 00:00</div>
+            </div>
+        </div>
+    </div>
+</div>

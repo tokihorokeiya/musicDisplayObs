@@ -1,0 +1,64 @@
+/* ==========================================================================
+   CHRISTMAS THEME: XMAS_PIXEL_SANTA
+   ========================================================================== */
+.theme-xmas_pixel_santa .cover-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-xmas_pixel_santa .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 0px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-xmas_pixel_santa .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 4px 4px 0 #052e16;
+  background: #18181b;
+}
+.theme-xmas_pixel_santa .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-xmas_pixel_santa .widget-card {
+  width: 890px; height: 196px; background: #0b2419;
+  border: 4px solid #ffffff; outline: 4px solid #dc2626; border-radius: 4px;
+  box-shadow: inset 0 0 0 4px #166534, 0 12px 28px rgba(0,0,0,0.45);
+  padding: 26px 26px 20px; position: relative; overflow: hidden;
+}
+.theme-xmas_pixel_santa .px-snow-cap {
+  position: absolute; top: 0; left: 0; right: 0; height: 12px;
+  background: repeating-linear-gradient(90deg, #ffffff 0 24px, #e0f2fe 24px 36px, #ffffff 36px 52px);
+  border-bottom: 3px solid #93c5fd;
+}
+.theme-xmas_pixel_santa .xmas-main { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-xmas_pixel_santa .cover-placeholder { background: #14532d; color: #facc15; }
+.theme-xmas_pixel_santa .theme-badge { font-family: "Space Mono", monospace; font-size: 12px; font-weight: 800; color: #facc15; }
+.theme-xmas_pixel_santa .track-title { font-family: "Space Mono", var(--standard-font) !important; font-size: 24px; color: #ffffff !important; text-shadow: 3px 3px 0 #052e16; }
+.theme-xmas_pixel_santa .artist-name { font-family: "Space Mono", var(--standard-font) !important; font-size: 15px; color: #bbf7d0; }
+.theme-xmas_pixel_santa .progress-bar-container { background: #052e16; border: 2.5px solid #ffffff; border-radius: 0; height: 12px; }
+.theme-xmas_pixel_santa .progress-bar-fill { background: repeating-linear-gradient(90deg, #ef4444 0 12px, #ffffff 12px 20px, #22c55e 20px 32px); border-radius: 0; }
+.theme-xmas_pixel_santa .time-display { color: #facc15; font-family: "Space Mono", monospace; font-weight: 800; }
+.theme-xmas_pixel_santa .sound-bars span { background: #ef4444; border-radius: 0; }
+.theme-xmas_pixel_santa .xmas-prop { width: 108px; height: 108px; flex-shrink: 0; }

@@ -1,0 +1,64 @@
+/* ==========================================================================
+   CHRISTMAS THEME: XMAS_NORDIC_KNIT
+   ========================================================================== */
+.theme-xmas_nordic_knit .cover-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-xmas_nordic_knit .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  border: 3px solid #b91c1c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-xmas_nordic_knit .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 3px solid #b91c1c;
+  box-shadow: 0 6px 14px rgba(127,29,29,0.18);
+  background: #18181b;
+}
+.theme-xmas_nordic_knit .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-xmas_nordic_knit .widget-card {
+  width: 900px; height: 196px; background: #fbf8f1;
+  border: 3px solid #b91c1c; border-radius: 18px; padding: 26px 28px;
+  position: relative; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+.theme-xmas_nordic_knit .knit-band {
+  position: absolute; left: 0; right: 0; height: 14px;
+  background: repeating-linear-gradient(45deg, #b91c1c 0 8px, #fbf8f1 8px 14px, #166534 14px 20px, #fbf8f1 20px 26px);
+}
+.theme-xmas_nordic_knit .knit-band.top { top: 0; border-bottom: 2px solid #b91c1c; }
+.theme-xmas_nordic_knit .knit-band.bottom { bottom: 0; border-top: 2px solid #b91c1c; }
+.theme-xmas_nordic_knit .xmas-main { width: 100%; height: 100%; display: flex; align-items: center; gap: 24px; }
+.theme-xmas_nordic_knit .cover-placeholder { background: #fee2e2; color: #b91c1c; }
+.theme-xmas_nordic_knit .theme-badge { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: #166534; }
+.theme-xmas_nordic_knit .track-title { font-size: 26px; font-weight: 800; color: #7f1d1d !important; text-shadow: none; }
+.theme-xmas_nordic_knit .artist-name { font-size: 15px; color: #4b5563; }
+.theme-xmas_nordic_knit .progress-bar-container { background: #e5e0d5; height: 7px; border-radius: 99px; }
+.theme-xmas_nordic_knit .progress-bar-fill { background: linear-gradient(90deg, #166534, #b91c1c); border-radius: 99px; }
+.theme-xmas_nordic_knit .time-display { color: #7f1d1d; font-weight: 700; }
+.theme-xmas_nordic_knit .sound-bars span { background: #b91c1c; }
+.theme-xmas_nordic_knit .xmas-prop { width: 108px; height: 108px; flex-shrink: 0; }

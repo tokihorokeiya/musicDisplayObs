@@ -1,0 +1,72 @@
+/* ==========================================================================
+   THEME: LIQUID_GLASS_CLOUD
+   ========================================================================== */
+.theme-liquid_glass_cloud .cover-wrapper {
+  position: relative;
+  width: 118px;
+  height: 118px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-liquid_glass_cloud .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid rgba(255,255,255,0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-liquid_glass_cloud .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid rgba(255,255,255,0.88);
+  box-shadow: inset 0 0 12px rgba(255,255,255,0.45), 0 6px 18px rgba(0,0,0,0.18);
+  background: #18181b;
+}
+.theme-liquid_glass_cloud .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-liquid_glass_cloud .widget-card {
+  width: 920px; height: 260px; background: transparent; position: relative;
+  display: flex; align-items: center; justify-content: center; overflow: visible;
+}
+.theme-liquid_glass_cloud .lg-cloud-svg {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;
+}
+.theme-liquid_glass_cloud .lg-cloud-content {
+  position: relative; z-index: 2; width: 646px; margin-top: 40px; margin-right: 68px;
+  display: flex; align-items: center; gap: 22px;
+}
+.theme-liquid_glass_cloud .cover-placeholder { background: rgba(255,255,255,0.16); color: #ffffff; }
+.theme-liquid_glass_cloud .track-title {
+  font-size: 28px; font-weight: 800; color: #ffffff !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.38); letter-spacing: -0.2px;
+}
+.theme-liquid_glass_cloud .artist-name {
+  font-size: 16px; font-weight: 600; color: rgba(255,255,255,0.92);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.35); margin-top: 2px;
+}
+.theme-liquid_glass_cloud .progress-bar-container {
+  background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.55); height: 8px; border-radius: 99px;
+}
+.theme-liquid_glass_cloud .progress-bar-fill {
+  background: linear-gradient(90deg, rgba(255,255,255,0.75), #ffffff);
+  box-shadow: 0 0 10px rgba(255,255,255,0.7); border-radius: 99px;
+}
+.theme-liquid_glass_cloud .time-display { color: rgba(255,255,255,0.95); text-shadow: 0 1px 8px rgba(0,0,0,0.35); }
+.theme-liquid_glass_cloud .sound-bars span { background: rgba(255,255,255,0.92); box-shadow: 0 0 6px rgba(255,255,255,0.6); }

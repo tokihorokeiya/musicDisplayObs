@@ -1,0 +1,68 @@
+/* ==========================================================================
+   THEME: BUBBLE_PASTEL_BOBA
+   ========================================================================== */
+.theme-bubble_pastel_boba .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-bubble_pastel_boba .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  border: 3.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-bubble_pastel_boba .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  object-fit: cover;
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(120,72,36,0.22);
+  background: #18181b;
+}
+.theme-bubble_pastel_boba .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-bubble_pastel_boba .widget-card {
+  width: 860px; height: 196px; border-radius: 44px; position: relative; overflow: hidden;
+  padding: 20px 36px 28px 26px;
+  background: linear-gradient(180deg, #fffaf2 0%, #f7e6cf 56%, #ebd0ad 100%);
+  border: 4px solid #ffffff;
+  box-shadow: 0 12px 28px rgba(120,72,36,0.22);
+}
+.theme-bubble_pastel_boba .boba-bg-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.theme-bubble_pastel_boba .boba-row { position: relative; z-index: 2; width: 100%; height: 100%; display: flex; align-items: center; gap: 24px; }
+.theme-bubble_pastel_boba .cover-placeholder { background: #fdf2e3; color: #92400e; }
+.theme-bubble_pastel_boba .theme-badge {
+  display: inline-flex; align-items: center; padding: 3px 13px; border-radius: 99px;
+  background: #ffffff; color: #854d27; font-size: 12px; font-weight: 800; letter-spacing: 0.08em;
+}
+.theme-bubble_pastel_boba .track-title { font-size: 27px; font-weight: 800; color: #451a03 !important; text-shadow: none; margin-top: 3px; }
+.theme-bubble_pastel_boba .artist-name { font-size: 16px; font-weight: 600; color: #92400e; margin-top: 2px; }
+.theme-bubble_pastel_boba .progress-bar-container {
+  background: rgba(255,255,255,0.88); height: 9px; border-radius: 99px;
+}
+.theme-bubble_pastel_boba .progress-bar-fill {
+  display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #f472b6, #d97706);
+}
+.theme-bubble_pastel_boba .time-display { color: #78350f; font-weight: 700; }
+.theme-bubble_pastel_boba .sound-bars span { background: #b45309; }

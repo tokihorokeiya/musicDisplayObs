@@ -169,7 +169,7 @@ function applyTheme(themeName) {
         themeLink.rel = 'stylesheet';
         document.head.appendChild(themeLink);
     }
-    const targetHref = `/static/css/themes/${themeName}.css?v=5.8`;
+    const targetHref = `/static/css/themes/${themeName}.css?v=6.1`;
     if (themeLink.getAttribute('href') !== targetHref) {
         themeLink.href = targetHref;
     }
@@ -228,7 +228,7 @@ function renderThemeHTML(theme) {
     }
 
     // Async Path: Fetch template file on-demand
-    fetch(`/static/templates/${theme}.html?v=5.8`)
+    fetch(`/static/templates/${theme}.html?v=6.1`)
         .then(res => {
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             return res.text();

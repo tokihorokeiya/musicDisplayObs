@@ -1,0 +1,60 @@
+<div class="widget-card" id="widget-card">
+    <svg class="pingxi-bg-svg" viewBox="0 0 864 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pxFireGrad" cx="50%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </radialGradient>
+    <filter id="pxGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#fb923c" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+  <!-- Misty Pingxi / Shifen mountain ridge -->
+  <path d="M0 196 L0 156 Q150 124 300 158 Q480 128 648 152 Q768 128 864 150 L864 196 Z" fill="rgba(15,23,42,0.54)"/>
+  <!-- Distant glowing sky lanterns -->
+  <g opacity="0.76">
+    <path d="M652 30 L671 30 L675 48 L667 60 L656 60 L648 48 Z" fill="url(#pxFireGrad)"/>
+    <circle cx="661.5" cy="54" r="3" fill="#fef9c3"/>
+    <path d="M704 14 L717 14 L720 26 L714 34 L707 34 L701 26 Z" fill="url(#pxFireGrad)" opacity="0.8"/>
+  </g>
+  <!-- Foreground Pingxi Sky Lantern -->
+  <g transform="translate(744, 22)" filter="url(#pxGlow)">
+    <path d="M22 6 L68 6 L82 48 L64 92 L26 92 L8 48 Z" fill="url(#pxFireGrad)" stroke="#fed7aa" stroke-width="1.8"/>
+    <path d="M45 6 L45 92 M22 6 L26 92 M68 6 L64 92" stroke="rgba(124,45,18,0.32)" stroke-width="1.4"/>
+    <text x="45" y="45" text-anchor="middle" font-size="18" font-weight="900" fill="#7c2d12" font-family="Microsoft JhengHei, sans-serif">平</text>
+    <text x="45" y="68" text-anchor="middle" font-size="18" font-weight="900" fill="#7c2d12" font-family="Microsoft JhengHei, sans-serif">安</text>
+    <ellipse cx="45" cy="92" rx="19" ry="4.4" fill="#451a03" stroke="#fde047" stroke-width="1.4"/>
+    <ellipse cx="45" cy="86" rx="7.5" ry="9.5" fill="#fef9c3"/>
+  </g>
+  <!-- Dreamy golden cloud-sheep silhouette gazing up beneath lantern -->
+  <g fill="#fef3c7" opacity="0.92" transform="translate(760, 134) scale(0.75)">
+    <circle cx="24" cy="20" r="10"/><circle cx="36" cy="18" r="12"/><circle cx="48" cy="22" r="9"/>
+    <circle cx="30" cy="28" r="9"/><circle cx="42" cy="28" r="9"/>
+    <circle cx="15" cy="22" r="7" fill="#fed7aa"/>
+    <path d="M14 14 C10 10, 16 8, 18 12" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <!-- Night stars -->
+  <g fill="#fef08a" opacity="0.78">
+    <circle cx="620" cy="36" r="2.2"/><circle cx="712" cy="70" r="2"/><circle cx="686" cy="118" r="1.8"/><circle cx="264" cy="28" r="2"/>
+  </g>
+</svg>
+    <div class="pingxi-row">
+        <div class="cover-wrapper">
+            <div class="cover-placeholder">♪</div>
+            <img class="cover-art" id="cover-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style="opacity: 0;" alt="">
+        </div>
+        <div class="info-box">
+            <div class="top-row">
+                <div class="theme-badge">🏮 平溪天燈 · TAIWAN WISHES</div>
+                <div class="sound-bars"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="marquee-wrapper" id="title-wrapper"><div class="marquee-content track-title" id="track-title">Waiting for music...</div></div>
+            <div class="artist-name" id="artist-name">No active playback</div>
+            <div class="progress-section">
+                <div class="progress-bar-container"><div class="progress-bar-fill" id="progress-fill"></div></div>
+                <div class="time-display" id="time-display">00:00 / 00:00</div>
+            </div>
+        </div>
+    </div>
+</div>

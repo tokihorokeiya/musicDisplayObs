@@ -29,13 +29,13 @@ class TestI18n(unittest.TestCase):
             )
 
     def test_theme_descriptions_completeness(self):
-        """All 110 themes must have a valid (name, description) tuple via get_theme_info in every language."""
+        """All 135 themes must have a valid (name, description) tuple via get_theme_info in every language."""
         en_themes = set(TRANSLATIONS["en"]["themes"].keys())
-        self.assertEqual(len(en_themes), 110, "English must have all 110 themes")
+        self.assertEqual(len(en_themes), 135, "English must have all 135 themes")
         self.assertEqual(
             set(TRANSLATIONS["zh_TW"]["themes"].keys()),
             en_themes,
-            "zh_TW must have all 110 themes"
+            "zh_TW must have all 135 themes"
         )
 
         for lang in self.EXPECTED_LANGUAGES:

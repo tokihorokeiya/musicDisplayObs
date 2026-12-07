@@ -1,0 +1,72 @@
+/* ==========================================================================
+   THEME: CNY_CLOUD_PORCELAIN
+   ========================================================================== */
+.theme-cny_cloud_porcelain .cover-wrapper {
+  position: relative;
+  width: 116px;
+  height: 116px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-cny_cloud_porcelain .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid #fffdf7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-cny_cloud_porcelain .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid #fffdf7;
+  box-shadow: none;
+  background: #18181b;
+}
+.theme-cny_cloud_porcelain .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-cny_cloud_porcelain .widget-card {
+  width: 864px; height: 196px; border-radius: 26px; position: relative; overflow: hidden;
+  padding: 22px 58px 22px 30px;
+  background: linear-gradient(135deg, #fffdf7 0%, #f9f1e1 100%);
+  border: 3.5px solid #c81e1e;
+  box-shadow: inset 0 0 0 6px #fffdf7, inset 0 0 0 8px #d97706, 0 14px 28px rgba(0,0,0,0.22);
+}
+.theme-cny_cloud_porcelain .cny-cloud-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.theme-cny_cloud_porcelain .ivory-row { position: relative; z-index: 2; width: 100%; height: 100%; display: flex; align-items: center; gap: 24px; }
+.theme-cny_cloud_porcelain .jade-cover-ring {
+  width: 128px; height: 128px; border-radius: 50%; padding: 6px; flex-shrink: 0;
+  background: linear-gradient(135deg, #6ee7b7, #059669, #34d399);
+  box-shadow: 0 5px 16px rgba(5,150,105,0.25); display: flex; align-items: center; justify-content: center;
+}
+.theme-cny_cloud_porcelain .cover-placeholder { background: #fef3c7; color: #b91c1c; }
+.theme-cny_cloud_porcelain .theme-badge {
+  font-size: 12px; font-weight: 800; letter-spacing: 0.18em; color: #b91c1c;
+}
+.theme-cny_cloud_porcelain .track-title { font-size: 27px; font-weight: 800; color: #2c1810 !important; text-shadow: none; margin-top: 3px; }
+.theme-cny_cloud_porcelain .artist-name { font-size: 16px; font-weight: 600; color: #854d27; margin-top: 2px; }
+.theme-cny_cloud_porcelain .progress-bar-container {
+  background: #ebd9be; height: 8px; border-radius: 99px;
+}
+.theme-cny_cloud_porcelain .progress-bar-fill {
+  display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #c81e1e, #f59e0b);
+}
+.theme-cny_cloud_porcelain .time-display { color: #78350f; font-weight: 700; }
+.theme-cny_cloud_porcelain .sound-bars span { background: #c81e1e; }

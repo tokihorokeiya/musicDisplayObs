@@ -1,0 +1,62 @@
+/* ==========================================================================
+   CHRISTMAS THEME: XMAS_GINGERBREAD
+   ========================================================================== */
+.theme-xmas_gingerbread .cover-wrapper {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.theme-xmas_gingerbread .cover-placeholder {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  border: 4px solid #fff7ed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  z-index: 1;
+}
+.theme-xmas_gingerbread .cover-art {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 4px solid #fff7ed;
+  box-shadow: 0 6px 16px rgba(69,26,3,0.35);
+  background: #18181b;
+}
+.theme-xmas_gingerbread .info-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.theme-xmas_gingerbread .widget-card {
+  width: 900px; height: 196px;
+  background: linear-gradient(145deg, #a85e2a 0%, #8c481c 60%, #753914 100%);
+  border: 4px solid #fff7ed; outline: 3px dashed rgba(255,247,237,0.75); outline-offset: -11px;
+  border-radius: 30px; padding: 22px 28px; box-shadow: 0 14px 30px rgba(0,0,0,0.42);
+}
+.theme-xmas_gingerbread .xmas-main { width: 100%; height: 100%; display: flex; align-items: center; gap: 22px; }
+.theme-xmas_gingerbread .cover-placeholder { background: #753914; color: #fff7ed; }
+.theme-xmas_gingerbread .theme-badge { background: #dc2626; color: #ffffff; border: 2px solid #fff7ed; font-size: 11px; font-weight: 800; letter-spacing: 0.12em; padding: 2px 11px; border-radius: 99px; }
+.theme-xmas_gingerbread .track-title { font-size: 26px; color: #fff7ed !important; text-shadow: 0 2px 6px rgba(69,26,3,0.55); }
+.theme-xmas_gingerbread .artist-name { font-size: 15px; color: #fed7aa; }
+.theme-xmas_gingerbread .progress-bar-container { background: rgba(255,247,237,0.28); border: 2px solid #fff7ed; height: 12px; border-radius: 99px; }
+.theme-xmas_gingerbread .progress-bar-fill {
+  background: repeating-linear-gradient(-45deg, #ef4444 0 10px, #ffffff 10px 20px);
+  border-radius: 99px;
+}
+.theme-xmas_gingerbread .time-display { color: #fff7ed; font-weight: 700; }
+.theme-xmas_gingerbread .sound-bars span { background: #fff7ed; }
+.theme-xmas_gingerbread .xmas-prop { width: 122px; height: 122px; flex-shrink: 0; }
